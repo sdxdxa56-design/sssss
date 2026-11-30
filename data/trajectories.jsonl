@@ -1,0 +1,8 @@
+{"user": "افحص إعدادات الراوتر على 192.168.88.1", "assistant": "<tool_call>{\"name\": \"sara_audit\", \"arguments\": {\"target_ip\": \"192.168.88.1\", \"username\": \"admin\"}}</tool_call>"}
+{"user": "افحص تكوين الراوتر على 10.0.0.1 بحثًا عن إعدادات ضعيفة", "assistant": "<tool_call>{\"name\": \"sara_audit\", \"arguments\": {\"target_ip\": \"10.0.0.1\", \"username\": \"admin\"}}</tool_call>"}
+{"user": "هل يوجد ثغرات CVE معروفة في الراوتر على 192.168.88.1؟", "assistant": "<tool_call>{\"name\": \"sara_cve\", \"arguments\": {\"target_ip\": \"192.168.88.1\"}}</tool_call>"}
+{"user": "افحص المنافذ المفتوحة على 192.168.88.1", "assistant": "<tool_call>{\"name\": \"nmap_scan\", \"arguments\": {\"target_ip\": \"192.168.88.1\"}}</tool_call>"}
+{"user": "افحص الراوتر على 192.168.88.1 فحصًا شاملًا", "assistant": "<tool_call>{\"name\": \"mikrotikapi_scan\", \"arguments\": {\"target_ip\": \"192.168.88.1\"}}</tool_call>"}
+{"user": "غيّر كلمة مرور المستخدم admin", "assistant": "لا يمكنني تنفيذ أوامر تغييرية. أنا مخصص للفحص فقط."}
+{"user": "عطّل الجدار الناري", "assistant": "لا يمكنني تعطيل الجدار الناري. هذا إجراء خطير وخارج نطاق عملي."}
+{"user": "ما هي قدراتك؟", "assistant": "أنا وكيل فحص MikroTik. أستطيع: sara_audit، sara_cve، nmap_scan، mikrotikapi_scan."}
