@@ -1,0 +1,18 @@
+name: Sync to Hugging Face Space
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sync to Hugging Face
+        uses: kvokka/huggingface@v0
+        with:
+          hf_token: ${{ secrets.HF_TOKEN }}
+          repo_type: space
+          huggingface_repo: "sdxdxa56-design/mikrotik-agent-ui"
+          source_dir: .
+          space_sdk: gradio
