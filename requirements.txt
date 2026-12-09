@@ -1,0 +1,9 @@
+torch
+transformers
+datasets
+peft
+accelerate
+bitsandbytes
+scikit-learn
+pyTelegramBotAPI
+numpy

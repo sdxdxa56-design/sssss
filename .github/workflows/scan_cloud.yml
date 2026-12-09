@@ -1,0 +1,34 @@
+name: Cloud Scan
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: 'Target IP'
+        required: true
+      chat_id:
+        description: 'Chat ID'
+        required: true
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - run: sudo apt-get update && sudo apt-get install -y nmap && pip install requests
+      - name: Run Scan
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          TARGET: ${{ inputs.target }}
+          CHAT_ID: ${{ inputs.chat_id }}
+        run: |
+          python3 -c "
+          import os, subprocess, requests
+          target = os.environ['TARGET']
+          chat_id = os.environ['CHAT_ID']
+          token = os.environ['BOT_TOKEN']
+          nmap = subprocess.run(f'nmap -F {target}', shell=True, capture_output=True, text=True).stdout
+          msg = '☁️ تقرير GitHub لـ ' + target + ':\n\`\`\`\n' + nmap[:3000] + '\n\`\`\`'
+          requests.post(f'https://api.telegram.org/bot{token}/sendMessage', json={'chat_id': chat_id, 'text': msg, 'parse_mode': 'Markdown'})
+          "

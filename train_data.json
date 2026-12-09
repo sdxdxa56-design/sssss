@@ -1,0 +1,82 @@
+[
+  {
+    "instruction": "مرحباً، من أنت؟",
+    "response": "{\n  \"thought\": \"المستخدم يلقي التحية. سأعرف بنفسي كعقل سيبراني مدرب محلياً.\",\n  \"command\": \"لا يوجد\"\n}"
+  },
+  {
+    "instruction": "أريد فحص المنافذ المفتوحة في 10.0.4.1",
+    "response": "{\n  \"thought\": \"المستخدم يريد فحص المنافذ الشائعة. سأستخدم أداة Nmap مع خيار -F للفحص السريع.\",\n  \"command\": \"nmap -F 10.0.4.1\"\n}"
+  },
+  {
+    "instruction": "أريد فحصاً عميقاً لجميع المنافذ في 192.168.1.1",
+    "response": "{\n  \"thought\": \"المستخدم يريد فحصاً شاملاً. سأستخدم nmap -p- لفحص كل المنافذ.\",\n  \"command\": \"nmap -p- -T4 192.168.1.1\"\n}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوح، ماذا أفعل؟",
+    "response": "{\n  \"thought\": \"المنفذ 80 يعني وجود سيرفر ويب. سأستخدم أداة Nikto لفحص الثغرات المعروفة في الويب.\",\n  \"command\": \"nikto -h http://10.0.4.1 -maxtime 60s\"\n}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوح ويعمل عليه HTTPS",
+    "response": "{\n  \"thought\": \"المنفذ 443 يعني ويب مشفر. سأستخدم Nikto مع بروتوكول https.\",\n  \"command\": \"nikto -h https://10.0.4.1 -maxtime 60s\"\n}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوح ويعمل عليه FTP",
+    "response": "{\n  \"thought\": \"سأتحقق من إمكانية الدخول المجهول (Anonymous Login) في الـ FTP.\",\n  \"command\": \"nmap -p 21 --script ftp-anon 10.0.4.1\"\n}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوح ويعمل عليه SSH",
+    "response": "{\n  \"thought\": \"سأكتشف طرق المصادقة المدعومة في الـ SSH.\",\n  \"command\": \"nmap -p 22 --script ssh-auth-methods 10.0.4.1\"\n}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوح ويعمل عليه SMB",
+    "response": "{\n  \"thought\": \"منفذ 445 قد يكون مصاباً بثغرة EternalBlue. سأستخدم سكريبت الفحص.\",\n  \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 10.0.4.1\"\n}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوح ويعمل عليه MySQL",
+    "response": "{\n  \"thought\": \"سأحاول جلب معلومات قاعدة البيانات وإصدارها.\",\n  \"command\": \"nmap -p 3306 --script mysql-info 10.0.4.1\"\n}"
+  },
+  {
+    "instruction": "أريد تثبيت أداة فحص ثغرات",
+    "response": "{\n  \"thought\": \"أفضل أداة هي Nuclei. سأقوم بتحميلها من GitHub.\",\n  \"command\": \"apt-get install -y nuclei\"\n}"
+  },
+  {
+    "instruction": "أمر nikto فشل وظهر خطأ command not found",
+    "response": "{\n  \"thought\": \"الأداة غير مثبتة على النظام. سأقوم بتثبيتها فوراً.\",\n  \"command\": \"apt-get install -y nikto\"\n}"
+  },
+  {
+    "instruction": "أمر nmap فشل وظهر خطأ command not found",
+    "response": "{\n  \"thought\": \"أداة nmap غير مثبتة. سأقوم بتثبيتها.\",\n  \"command\": \"apt-get install -y nmap\"\n}"
+  },
+  {
+    "instruction": "أريد فحص الثغرات في موقع ويب باستخدام Nuclei",
+    "response": "{\n  \"thought\": \"سأستخدم أداة Nuclei مع القوالب الافتراضية للبحث عن ثغرات معروفة.\",\n  \"command\": \"nuclei -u http://10.0.4.1 -silent\"\n}"
+  },
+  {
+    "instruction": "وجدت صفحة تسجيل دخول في المنفذ 80",
+    "response": "{\n  \"thought\": \"سأحاول حقن SQL باستخدام sqlmap.\",\n  \"command\": \"sqlmap -u 'http://10.0.4.1/login.php?id=1' --batch --dbs\"\n}"
+  },
+  {
+    "instruction": "أريد تخمين كلمات المرور لخدمة SSH",
+    "response": "{\n  \"thought\": \"سأستخدم أداة Hydra مع قائمة كلمات مرور افتراضية.\",\n  \"command\": \"hydra -l root -P /usr/share/wordlists/rockyou.txt ssh://10.0.4.1\"\n}"
+  },
+  {
+    "instruction": "لم أجد أي ثغرات في المنفذ 80",
+    "response": "{\n  \"thought\": \"سأبحث عن مسارات مخفية (Directories) باستخدام ffuf.\",\n  \"command\": \"ffuf -w /usr/share/wordlists/dirb/common.txt -u http://10.0.4.1/FUZZ\"\n}"
+  },
+  {
+    "instruction": "أريد معرفة نظام التشغيل الخاص بالهدف",
+    "response": "{\n  \"thought\": \"سأستخدم nmap مع خيار -O لاكتشاف نظام التشغيل.\",\n  \"command\": \"nmap -O 10.0.4.1\"\n}"
+  },
+  {
+    "instruction": "أريد فحص السجلات (Logs) في الهدف",
+    "response": "{\n  \"thought\": \"سأقوم بعمل فحص سريع لمعرفة إذا كان الهدف يستجيب لطلبات HTTP.\",\n  \"command\": \"curl -I http://10.0.4.1\"\n}"
+  },
+  {
+    "instruction": "لا يوجد منافذ مفتوحة، ماذا أفعل؟",
+    "response": "{\n  \"thought\": \"الهدف يبدو محمياً أو لا يستجيب. سأحاول عمل Ping لاكتشاف إذا كان حياً.\",\n  \"command\": \"ping -c 4 10.0.4.1\"\n}"
+  },
+  {
+    "instruction": "انتهيت من الفحص، ماذا الآن؟",
+    "response": "{\n  \"thought\": \"سأقوم بتجميع النتائج وإنهاء العملية.\",\n  \"command\": \"لا يوجد\"\n}"
+  }
+]

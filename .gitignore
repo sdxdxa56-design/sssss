@@ -1,0 +1,11 @@
+libs/
+telebot/
+__pycache__/
+*.db
+tmp/
+*.zip
+my_trained_agent/
+merged_agent/
+experience.json
+*.whl
+*.pyc
