@@ -90,7 +90,7 @@ print(f"✅ الجلسة {state['run']} انتهت - {state['steps_done']}/{TOTA
 # 🔥 التشغيل التلقائي للجلسة التالية
 if not state["finished"]:
     print("🔄 جدولة الجلسة التالية تلقائياً...")
-    gh_token = os.environ.get("GH_TOKEN")
+    gh_token = os.environ.get("PAT_TOKEN")
     if gh_token:
         try:
             r = requests.post(
