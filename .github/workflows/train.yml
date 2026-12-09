@@ -1,17 +1,46 @@
-name: Train AI Agent
+name: Train AI Agent - Chunked
 on:
   workflow_dispatch:
+  push:
+    paths: ['train_data.json']
+
+permissions:
+  actions: write
+  contents: read
+
 jobs:
   train:
     runs-on: ubuntu-latest
+    timeout-minutes: 350  # أقل من 6 ساعات
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
+        with: { python-version: '3.10' }
+      - name: Install Dependencies
+        run: pip install torch transformers datasets peft accelerate bitsandbytes requests
+      - name: Restore Checkpoint from Previous Session
+        uses: actions/cache/restore@v4
         with:
-          python-version: '3.10'
-      - run: pip install torch transformers datasets peft accelerate
-      - run: python train_model.py
-      - uses: actions/upload-artifact@v4
+          path: |
+            checkpoints
+            training_state.json
+          key: checkpoint-v3-${{ github.run_number }}
+          restore-keys: checkpoint-v3-
+      - name: Train for This Chunk
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python train_resumable.py
+      - name: Save Checkpoint
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            checkpoints
+            training_state.json
+          key: checkpoint-v3-${{ github.run_number }}
+      - name: Upload Final Model (if complete)
+        if: hashFiles('final_model/**') != ''
+        uses: actions/upload-artifact@v4
         with:
           name: trained-agent-model
-          path: ./merged_agent
+          path: ./final_model
