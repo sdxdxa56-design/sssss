@@ -4,7 +4,7 @@ from transformers import AutoModelForCausalLM, AutoTokenizer, TrainingArguments,
 from peft import LoraConfig, get_peft_model, PeftModel
 import torch
 
-MODEL_ID = "Qwen/Qwen2.5-1.5B-Instruct"
+MODEL_ID = "Qwen/Qwen2.5-7B-Instruct"
 MAX_STEPS_PER_RUN = 80
 MAX_RUNTIME_HOURS = 5.0
 TOTAL_STEPS = 240
