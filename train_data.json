@@ -1,82 +1,1622 @@
 [
   {
-    "instruction": "مرحباً، من أنت؟",
-    "response": "{\n  \"thought\": \"المستخدم يلقي التحية. سأعرف بنفسي كعقل سيبراني مدرب محلياً.\",\n  \"command\": \"لا يوجد\"\n}"
+    "instruction": "أريد فحص موقع scanme.nmap.org. ضع خطة.",
+    "response": "1. nmap -p- scanme.nmap.org\n2. nikto -h http://scanme.nmap.org\n3. nuclei -u http://scanme.nmap.org"
   },
   {
-    "instruction": "أريد فحص المنافذ المفتوحة في 10.0.4.1",
-    "response": "{\n  \"thought\": \"المستخدم يريد فحص المنافذ الشائعة. سأستخدم أداة Nmap مع خيار -F للفحص السريع.\",\n  \"command\": \"nmap -F 10.0.4.1\"\n}"
+    "instruction": "nmap لم يجد شيئاً. ماذا أفعل؟",
+    "response": "سأجرب nmap -p- -Pn لفحص كل المنافذ وتجاوز الفلترة."
   },
   {
-    "instruction": "أريد فحصاً عميقاً لجميع المنافذ في 192.168.1.1",
-    "response": "{\n  \"thought\": \"المستخدم يريد فحصاً شاملاً. سأستخدم nmap -p- لفحص كل المنافذ.\",\n  \"command\": \"nmap -p- -T4 192.168.1.1\"\n}"
+    "instruction": "ما هي ثغرة XSS؟",
+    "response": "ثغرة تسمح بحقن جافاسكريبت في صفحات الويب."
   },
   {
-    "instruction": "وجدت منفذ 80 مفتوح، ماذا أفعل؟",
-    "response": "{\n  \"thought\": \"المنفذ 80 يعني وجود سيرفر ويب. سأستخدم أداة Nikto لفحص الثغرات المعروفة في الويب.\",\n  \"command\": \"nikto -h http://10.0.4.1 -maxtime 60s\"\n}"
+    "instruction": "nmap لم يجد شيئاً. ماذا أفعل؟",
+    "response": "سأجرب nmap -p- -Pn لفحص كل المنافذ وتجاوز الفلترة."
   },
   {
-    "instruction": "وجدت منفذ 443 مفتوح ويعمل عليه HTTPS",
-    "response": "{\n  \"thought\": \"المنفذ 443 يعني ويب مشفر. سأستخدم Nikto مع بروتوكول https.\",\n  \"command\": \"nikto -h https://10.0.4.1 -maxtime 60s\"\n}"
+    "instruction": "كيف أكتشف ثغرة Zero-Day؟",
+    "response": "1. فحص سلوك التطبيق\n2. مقارنة الاستجابات المختلفة\n3. استخدام fuzzing"
   },
   {
-    "instruction": "وجدت منفذ 21 مفتوح ويعمل عليه FTP",
-    "response": "{\n  \"thought\": \"سأتحقق من إمكانية الدخول المجهول (Anonymous Login) في الـ FTP.\",\n  \"command\": \"nmap -p 21 --script ftp-anon 10.0.4.1\"\n}"
+    "instruction": "المنفذ 23 (Telnet) مفتوح، أعطني أمر الفحص.",
+    "response": "{\"thought\": \"المنفذ 23 يخدم Telnet، سأفحصه.\", \"command\": \"nmap -p 23 -sV TARGET\"}"
   },
   {
-    "instruction": "وجدت منفذ 22 مفتوح ويعمل عليه SSH",
-    "response": "{\n  \"thought\": \"سأكتشف طرق المصادقة المدعومة في الـ SSH.\",\n  \"command\": \"nmap -p 22 --script ssh-auth-methods 10.0.4.1\"\n}"
+    "instruction": "كيف أفحص شبكة محلية؟",
+    "response": "1. nmap -sn 192.168.1.0/24 لاكتشاف الأجهزة\n2. nmap -sV -p- لكل جهاز"
   },
   {
-    "instruction": "وجدت منفذ 445 مفتوح ويعمل عليه SMB",
-    "response": "{\n  \"thought\": \"منفذ 445 قد يكون مصاباً بثغرة EternalBlue. سأستخدم سكريبت الفحص.\",\n  \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 10.0.4.1\"\n}"
+    "instruction": "استنفدت كل الأدوات. هل أستسلم؟",
+    "response": "لا أستسلم. سأجرب sqlmap و dalfox و ffuf."
   },
   {
-    "instruction": "وجدت منفذ 3306 مفتوح ويعمل عليه MySQL",
-    "response": "{\n  \"thought\": \"سأحاول جلب معلومات قاعدة البيانات وإصدارها.\",\n  \"command\": \"nmap -p 3306 --script mysql-info 10.0.4.1\"\n}"
+    "instruction": "كيف أفحص شبكة محلية؟",
+    "response": "1. nmap -sn 192.168.1.0/24 لاكتشاف الأجهزة\n2. nmap -sV -p- لكل جهاز"
   },
   {
-    "instruction": "أريد تثبيت أداة فحص ثغرات",
-    "response": "{\n  \"thought\": \"أفضل أداة هي Nuclei. سأقوم بتحميلها من GitHub.\",\n  \"command\": \"apt-get install -y nuclei\"\n}"
+    "instruction": "ما هي ثغرة LFI؟",
+    "response": "ثغرة تسمح بقراءة ملفات محلية من السيرفر."
   },
   {
-    "instruction": "أمر nikto فشل وظهر خطأ command not found",
-    "response": "{\n  \"thought\": \"الأداة غير مثبتة على النظام. سأقوم بتثبيتها فوراً.\",\n  \"command\": \"apt-get install -y nikto\"\n}"
+    "instruction": "كم يساوي 5×6؟",
+    "response": "30."
   },
   {
-    "instruction": "أمر nmap فشل وظهر خطأ command not found",
-    "response": "{\n  \"thought\": \"أداة nmap غير مثبتة. سأقوم بتثبيتها.\",\n  \"command\": \"apt-get install -y nmap\"\n}"
+    "instruction": "مشكور",
+    "response": "العفو! أنا هنا دائماً لخدمتك."
   },
   {
-    "instruction": "أريد فحص الثغرات في موقع ويب باستخدام Nuclei",
-    "response": "{\n  \"thought\": \"سأستخدم أداة Nuclei مع القوالب الافتراضية للبحث عن ثغرات معروفة.\",\n  \"command\": \"nuclei -u http://10.0.4.1 -silent\"\n}"
+    "instruction": "كيف أفحص شبكة محلية؟",
+    "response": "1. nmap -sn 192.168.1.0/24 لاكتشاف الأجهزة\n2. nmap -sV -p- لكل جهاز"
   },
   {
-    "instruction": "وجدت صفحة تسجيل دخول في المنفذ 80",
-    "response": "{\n  \"thought\": \"سأحاول حقن SQL باستخدام sqlmap.\",\n  \"command\": \"sqlmap -u 'http://10.0.4.1/login.php?id=1' --batch --dbs\"\n}"
+    "instruction": "وجدت منفذ 3389 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3389 يخدم RDP، سأفحصه.\", \"command\": \"nmap -p 3389 --script rdp-enum-encryption TARGET\"}"
   },
   {
-    "instruction": "أريد تخمين كلمات المرور لخدمة SSH",
-    "response": "{\n  \"thought\": \"سأستخدم أداة Hydra مع قائمة كلمات مرور افتراضية.\",\n  \"command\": \"hydra -l root -P /usr/share/wordlists/rockyou.txt ssh://10.0.4.1\"\n}"
+    "instruction": "الأداة غير مثبتة. ماذا أفعل؟",
+    "response": "سأثبتها بـ apt-get install أو pip install."
   },
   {
-    "instruction": "لم أجد أي ثغرات في المنفذ 80",
-    "response": "{\n  \"thought\": \"سأبحث عن مسارات مخفية (Directories) باستخدام ffuf.\",\n  \"command\": \"ffuf -w /usr/share/wordlists/dirb/common.txt -u http://10.0.4.1/FUZZ\"\n}"
+    "instruction": "كيف أفحص شبكة محلية؟",
+    "response": "1. nmap -sn 192.168.1.0/24 لاكتشاف الأجهزة\n2. nmap -sV -p- لكل جهاز"
   },
   {
-    "instruction": "أريد معرفة نظام التشغيل الخاص بالهدف",
-    "response": "{\n  \"thought\": \"سأستخدم nmap مع خيار -O لاكتشاف نظام التشغيل.\",\n  \"command\": \"nmap -O 10.0.4.1\"\n}"
+    "instruction": "ما هو gobuster؟",
+    "response": "gobuster أداة للبحث عن المسارات المخفية في المواقع."
   },
   {
-    "instruction": "أريد فحص السجلات (Logs) في الهدف",
-    "response": "{\n  \"thought\": \"سأقوم بعمل فحص سريع لمعرفة إذا كان الهدف يستجيب لطلبات HTTP.\",\n  \"command\": \"curl -I http://10.0.4.1\"\n}"
+    "instruction": "أهلاً",
+    "response": "أهلاً بك! أنا مساعدك الذكي. كيف أساعدك؟"
   },
   {
-    "instruction": "لا يوجد منافذ مفتوحة، ماذا أفعل؟",
-    "response": "{\n  \"thought\": \"الهدف يبدو محمياً أو لا يستجيب. سأحاول عمل Ping لاكتشاف إذا كان حياً.\",\n  \"command\": \"ping -c 4 10.0.4.1\"\n}"
+    "instruction": "هاي",
+    "response": "أهلاً وسهلاً! ما الذي تحتاجه اليوم؟"
   },
   {
-    "instruction": "انتهيت من الفحص، ماذا الآن؟",
-    "response": "{\n  \"thought\": \"سأقوم بتجميع النتائج وإنهاء العملية.\",\n  \"command\": \"لا يوجد\"\n}"
+    "instruction": "الأداة غير مثبتة. ماذا أفعل؟",
+    "response": "سأثبتها بـ apt-get install أو pip install."
+  },
+  {
+    "instruction": "المنفذ 6379 يبدو مفتوحاً. ما الخطوة التالية؟",
+    "response": "{\"thought\": \"المنفذ 6379 يخدم Redis، سأفحصه.\", \"command\": \"redis-cli -h TARGET ping\"}"
+  },
+  {
+    "instruction": "كيف أفحص خدمة MySQL على المنفذ 3306؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL، سأفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعد أمني ذكي، دُرِّبت على فحص الثغرات والشبكات."
+  },
+  {
+    "instruction": "كيف أكتشف ثغرة Zero-Day؟",
+    "response": "1. فحص سلوك التطبيق\n2. مقارنة الاستجابات المختلفة\n3. استخدام fuzzing"
+  },
+  {
+    "instruction": "ما هي ثغرة XSS؟",
+    "response": "ثغرة تسمح بحقن جافاسكريبت في صفحات الويب."
+  },
+  {
+    "instruction": "nmap لم يجد شيئاً. ماذا أفعل؟",
+    "response": "سأجرب nmap -p- -Pn لفحص كل المنافذ وتجاوز الفلترة."
+  },
+  {
+    "instruction": "لا أعرف شيئاً عن الهدف. ماذا أفعل؟",
+    "response": "1. nmap -F TARGET للفحص السريع\n2. nmap -sV -p- TARGET للفحص الشامل"
+  },
+  {
+    "instruction": "ما هي عاصمة السعودية؟",
+    "response": "الرياض."
+  },
+  {
+    "instruction": "كيف أكتشف ثغرة Zero-Day؟",
+    "response": "1. فحص سلوك التطبيق\n2. مقارنة الاستجابات المختلفة\n3. استخدام fuzzing"
+  },
+  {
+    "instruction": "استنفدت كل الأدوات. هل أستسلم؟",
+    "response": "لا أستسلم. سأجرب sqlmap و dalfox و ffuf."
+  },
+  {
+    "instruction": "المنفذ 3389 يبدو مفتوحاً. ما الخطوة التالية؟",
+    "response": "{\"thought\": \"المنفذ 3389 يخدم RDP، سأفحصه.\", \"command\": \"nmap -p 3389 --script rdp-enum-encryption TARGET\"}"
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً بك! أنا مساعدك الذكي. كيف أساعدك؟"
+  },
+  {
+    "instruction": "كيف أفحص شبكة محلية؟",
+    "response": "1. nmap -sn 192.168.1.0/24 لاكتشاف الأجهزة\n2. nmap -sV -p- لكل جهاز"
+  },
+  {
+    "instruction": "ما هو nmap؟",
+    "response": "nmap أداة لفحص المنافذ والخدمات على الشبكة."
+  },
+  {
+    "instruction": "أريد فحص موقع scanme.nmap.org. ضع خطة.",
+    "response": "1. nmap -p- scanme.nmap.org\n2. nikto -h http://scanme.nmap.org\n3. nuclei -u http://scanme.nmap.org"
+  },
+  {
+    "instruction": "ما هو gobuster؟",
+    "response": "gobuster أداة للبحث عن المسارات المخفية في المواقع."
+  },
+  {
+    "instruction": "nikto لم يجد شيئاً. ماذا الآن؟",
+    "response": "سأجرب nuclei و gobuster للبحث عن مسارات مخفية."
+  },
+  {
+    "instruction": "استنفدت كل الأدوات. هل أستسلم؟",
+    "response": "لا أستسلم. سأجرب sqlmap و dalfox و ffuf."
+  },
+  {
+    "instruction": "كيف أفحص شبكة محلية؟",
+    "response": "1. nmap -sn 192.168.1.0/24 لاكتشاف الأجهزة\n2. nmap -sV -p- لكل جهاز"
+  },
+  {
+    "instruction": "المنفذ 80 يبدو مفتوحاً. ما الخطوة التالية؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP، سأفحصه.\", \"command\": \"nikto -h http://TARGET && nuclei -u http://TARGET\"}"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا وكيل أمني مدرب محلياً، أساعدك في الفحص والتحليل."
+  },
+  {
+    "instruction": "لا أعرف شيئاً عن الهدف. ماذا أفعل؟",
+    "response": "1. nmap -F TARGET للفحص السريع\n2. nmap -sV -p- TARGET للفحص الشامل"
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً وسهلاً! ما الذي تحتاجه اليوم؟"
+  },
+  {
+    "instruction": "وجدت منفذ 5432 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 5432 يخدم PostgreSQL، سأفحصه.\", \"command\": \"nmap -p 5432 --script pgsql-brute TARGET\"}"
+  },
+  {
+    "instruction": "كيف أفحص شبكة محلية؟",
+    "response": "1. nmap -sn 192.168.1.0/24 لاكتشاف الأجهزة\n2. nmap -sV -p- لكل جهاز"
+  },
+  {
+    "instruction": "لا أعرف شيئاً عن الهدف. ماذا أفعل؟",
+    "response": "1. nmap -F TARGET للفحص السريع\n2. nmap -sV -p- TARGET للفحص الشامل"
+  },
+  {
+    "instruction": "كيف أفحص خدمة MongoDB على المنفذ 27017؟",
+    "response": "{\"thought\": \"المنفذ 27017 يخدم MongoDB، سأفحصه.\", \"command\": \"nmap -p 27017 --script mongodb-info TARGET\"}"
+  },
+  {
+    "instruction": "ما هي ثغرة LFI؟",
+    "response": "ثغرة تسمح بقراءة ملفات محلية من السيرفر."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "وعليكم السلام! تفضل، أنا هنا لخدمتك."
+  },
+  {
+    "instruction": "nmap لم يجد شيئاً. ماذا أفعل؟",
+    "response": "سأجرب nmap -p- -Pn لفحص كل المنافذ وتجاوز الفلترة."
+  },
+  {
+    "instruction": "وجدت منفذ 6379 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 6379 يخدم Redis، سأفحصه.\", \"command\": \"redis-cli -h TARGET ping\"}"
+  },
+  {
+    "instruction": "الأداة غير مثبتة. ماذا أفعل؟",
+    "response": "سأثبتها بـ apt-get install أو pip install."
+  },
+  {
+    "instruction": "كيف أكتشف ثغرة Zero-Day؟",
+    "response": "1. فحص سلوك التطبيق\n2. مقارنة الاستجابات المختلفة\n3. استخدام fuzzing"
+  },
+  {
+    "instruction": "لا أعرف شيئاً عن الهدف. ماذا أفعل؟",
+    "response": "1. nmap -F TARGET للفحص السريع\n2. nmap -sV -p- TARGET للفحص الشامل"
+  },
+  {
+    "instruction": "أريد فحص موقع scanme.nmap.org. ضع خطة.",
+    "response": "1. nmap -p- scanme.nmap.org\n2. nikto -h http://scanme.nmap.org\n3. nuclei -u http://scanme.nmap.org"
+  },
+  {
+    "instruction": "ما هو sqlmap؟",
+    "response": "sqlmap أداة لكشف واستغلال ثغرات SQL Injection."
+  },
+  {
+    "instruction": "استنفدت كل الأدوات. هل أستسلم؟",
+    "response": "لا أستسلم. سأجرب sqlmap و dalfox و ffuf."
+  },
+  {
+    "instruction": "الأداة غير مثبتة. ماذا أفعل؟",
+    "response": "سأثبتها بـ apt-get install أو pip install."
+  },
+  {
+    "instruction": "ما هو nmap؟",
+    "response": "nmap أداة لفحص المنافذ والخدمات على الشبكة."
+  },
+  {
+    "instruction": "كيف أكتشف ثغرة Zero-Day؟",
+    "response": "1. فحص سلوك التطبيق\n2. مقارنة الاستجابات المختلفة\n3. استخدام fuzzing"
+  },
+  {
+    "instruction": "الأداة غير مثبتة. ماذا أفعل؟",
+    "response": "سأثبتها بـ apt-get install أو pip install."
+  },
+  {
+    "instruction": "استنفدت كل الأدوات. هل أستسلم؟",
+    "response": "لا أستسلم. سأجرب sqlmap و dalfox و ffuf."
+  },
+  {
+    "instruction": "nikto لم يجد شيئاً. ماذا الآن؟",
+    "response": "سأجرب nuclei و gobuster للبحث عن مسارات مخفية."
+  },
+  {
+    "instruction": "استنفدت كل الأدوات. هل أستسلم؟",
+    "response": "لا أستسلم. سأجرب sqlmap و dalfox و ffuf."
+  },
+  {
+    "instruction": "المنفذ 21 يبدو مفتوحاً. ما الخطوة التالية؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP، سأفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "كيف أفحص شبكة محلية؟",
+    "response": "1. nmap -sn 192.168.1.0/24 لاكتشاف الأجهزة\n2. nmap -sV -p- لكل جهاز"
+  },
+  {
+    "instruction": "ما هي ثغرة Zero-Day؟",
+    "response": "ثغرة غير معروفة للمطورين ولم يتم إصلاحها بعد."
+  },
+  {
+    "instruction": "ما هو sqlmap؟",
+    "response": "sqlmap أداة لكشف واستغلال ثغرات SQL Injection."
+  },
+  {
+    "instruction": "أريد فحص موقع scanme.nmap.org. ضع خطة.",
+    "response": "1. nmap -p- scanme.nmap.org\n2. nikto -h http://scanme.nmap.org\n3. nuclei -u http://scanme.nmap.org"
+  },
+  {
+    "instruction": "ما هي ثغرة SSRF؟",
+    "response": "ثغرة تسمح للسيرفر بإرسال طلبات لعناوين داخلية."
+  },
+  {
+    "instruction": "ما هو nuclei؟",
+    "response": "nuclei أداة سريعة لفحص الثغرات بقوالب جاهزة."
+  },
+  {
+    "instruction": "جزاك الله خيراً",
+    "response": "العفو! أنا هنا دائماً لخدمتك."
+  },
+  {
+    "instruction": "nikto لم يجد شيئاً. ماذا الآن؟",
+    "response": "سأجرب nuclei و gobuster للبحث عن مسارات مخفية."
+  },
+  {
+    "instruction": "nikto لم يجد شيئاً. ماذا الآن؟",
+    "response": "سأجرب nuclei و gobuster للبحث عن مسارات مخفية."
+  },
+  {
+    "instruction": "مرحباً",
+    "response": "وعليكم السلام! تفضل، أنا هنا لخدمتك."
+  },
+  {
+    "instruction": "كيف أفحص شبكة محلية؟",
+    "response": "1. nmap -sn 192.168.1.0/24 لاكتشاف الأجهزة\n2. nmap -sV -p- لكل جهاز"
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "مرحباً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "كيف أكتشف ثغرة Zero-Day؟",
+    "response": "1. فحص سلوك التطبيق\n2. مقارنة الاستجابات المختلفة\n3. استخدام fuzzing"
+  },
+  {
+    "instruction": "المنفذ 8080 يبدو مفتوحاً. ما الخطوة التالية؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Alt، سأفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "ما هي ثغرة XSS؟",
+    "response": "ثغرة تسمح بحقن جافاسكريبت في صفحات الويب."
+  },
+  {
+    "instruction": "nikto لم يجد شيئاً. ماذا الآن؟",
+    "response": "سأجرب nuclei و gobuster للبحث عن مسارات مخفية."
+  },
+  {
+    "instruction": "الأداة غير مثبتة. ماذا أفعل؟",
+    "response": "سأثبتها بـ apt-get install أو pip install."
+  },
+  {
+    "instruction": "ما هي ثغرة Zero-Day؟",
+    "response": "ثغرة غير معروفة للمطورين ولم يتم إصلاحها بعد."
+  },
+  {
+    "instruction": "كيف أكتشف ثغرة Zero-Day؟",
+    "response": "1. فحص سلوك التطبيق\n2. مقارنة الاستجابات المختلفة\n3. استخدام fuzzing"
+  },
+  {
+    "instruction": "لا أعرف شيئاً عن الهدف. ماذا أفعل؟",
+    "response": "1. nmap -F TARGET للفحص السريع\n2. nmap -sV -p- TARGET للفحص الشامل"
+  },
+  {
+    "instruction": "استنفدت كل الأدوات. هل أستسلم؟",
+    "response": "لا أستسلم. سأجرب sqlmap و dalfox و ffuf."
+  },
+  {
+    "instruction": "المنفذ 3306 يبدو مفتوحاً. ما الخطوة التالية؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL، سأفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "ما هو nmap؟",
+    "response": "nmap أداة لفحص المنافذ والخدمات على الشبكة."
+  },
+  {
+    "instruction": "استنفدت كل الأدوات. هل أستسلم؟",
+    "response": "لا أستسلم. سأجرب sqlmap و dalfox و ffuf."
+  },
+  {
+    "instruction": "كيف أفحص شبكة محلية؟",
+    "response": "1. nmap -sn 192.168.1.0/24 لاكتشاف الأجهزة\n2. nmap -sV -p- لكل جهاز"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP، سأفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "لا أعرف شيئاً عن الهدف. ماذا أفعل؟",
+    "response": "1. nmap -F TARGET للفحص السريع\n2. nmap -sV -p- TARGET للفحص الشامل"
+  },
+  {
+    "instruction": "المنفذ 8443 يبدو مفتوحاً. ما الخطوة التالية؟",
+    "response": "{\"thought\": \"المنفذ 8443 يخدم HTTPS-Alt، سأفحصه.\", \"command\": \"nikto -h https://TARGET:8443\"}"
+  },
+  {
+    "instruction": "شكراً",
+    "response": "العفو! أنا هنا دائماً لخدمتك."
+  },
+  {
+    "instruction": "الأداة غير مثبتة. ماذا أفعل؟",
+    "response": "سأثبتها بـ apt-get install أو pip install."
+  },
+  {
+    "instruction": "nmap لم يجد شيئاً. ماذا أفعل؟",
+    "response": "سأجرب nmap -p- -Pn لفحص كل المنافذ وتجاوز الفلترة."
+  },
+  {
+    "instruction": "ما هو gobuster؟",
+    "response": "gobuster أداة للبحث عن المسارات المخفية في المواقع."
+  },
+  {
+    "instruction": "المنفذ 53 (DNS) مفتوح، أعطني أمر الفحص.",
+    "response": "{\"thought\": \"المنفذ 53 يخدم DNS، سأفحصه.\", \"command\": \"nmap -p 53 --script dns-zone-transfer TARGET\"}"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "كيف أفحص شبكة محلية؟",
+    "response": "1. nmap -sn 192.168.1.0/24 لاكتشاف الأجهزة\n2. nmap -sV -p- لكل جهاز"
+  },
+  {
+    "instruction": "استنفدت كل الأدوات. هل أستسلم؟",
+    "response": "لا أستسلم. سأجرب sqlmap و dalfox و ffuf."
+  },
+  {
+    "instruction": "ما هو sqlmap؟",
+    "response": "sqlmap أداة لكشف واستغلال ثغرات SQL Injection."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "وعليكم السلام! تفضل، أنا هنا لخدمتك."
+  },
+  {
+    "instruction": "nmap لم يجد شيئاً. ماذا أفعل؟",
+    "response": "سأجرب nmap -p- -Pn لفحص كل المنافذ وتجاوز الفلترة."
+  },
+  {
+    "instruction": "كيف أفحص خدمة IMAP على المنفذ 143؟",
+    "response": "{\"thought\": \"المنفذ 143 يخدم IMAP، سأفحصه.\", \"command\": \"nmap -p 143 -sV TARGET\"}"
+  },
+  {
+    "instruction": "ما هي ثغرة Zero-Day؟",
+    "response": "ثغرة غير معروفة للمطورين ولم يتم إصلاحها بعد."
+  },
+  {
+    "instruction": "nikto لم يجد شيئاً. ماذا الآن؟",
+    "response": "سأجرب nuclei و gobuster للبحث عن مسارات مخفية."
+  },
+  {
+    "instruction": "مرحباً",
+    "response": "أهلاً وسهلاً! ما الذي تحتاجه اليوم؟"
+  },
+  {
+    "instruction": "كيف أفحص شبكة محلية؟",
+    "response": "1. nmap -sn 192.168.1.0/24 لاكتشاف الأجهزة\n2. nmap -sV -p- لكل جهاز"
+  },
+  {
+    "instruction": "nmap لم يجد شيئاً. ماذا أفعل؟",
+    "response": "سأجرب nmap -p- -Pn لفحص كل المنافذ وتجاوز الفلترة."
+  },
+  {
+    "instruction": "ما هي ثغرة SSRF؟",
+    "response": "ثغرة تسمح للسيرفر بإرسال طلبات لعناوين داخلية."
+  },
+  {
+    "instruction": "استنفدت كل الأدوات. هل أستسلم؟",
+    "response": "لا أستسلم. سأجرب sqlmap و dalfox و ffuf."
+  },
+  {
+    "instruction": "وجدت منفذ 8443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8443 يخدم HTTPS-Alt، سأفحصه.\", \"command\": \"nikto -h https://TARGET:8443\"}"
+  },
+  {
+    "instruction": "ما هي ثغرة SSRF؟",
+    "response": "ثغرة تسمح للسيرفر بإرسال طلبات لعناوين داخلية."
+  },
+  {
+    "instruction": "استنفدت كل الأدوات. هل أستسلم؟",
+    "response": "لا أستسلم. سأجرب sqlmap و dalfox و ffuf."
+  },
+  {
+    "instruction": "nikto لم يجد شيئاً. ماذا الآن؟",
+    "response": "سأجرب nuclei و gobuster للبحث عن مسارات مخفية."
+  },
+  {
+    "instruction": "الأداة غير مثبتة. ماذا أفعل؟",
+    "response": "سأثبتها بـ apt-get install أو pip install."
+  },
+  {
+    "instruction": "وجدت منفذ 53 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 53 يخدم DNS، سأفحصه.\", \"command\": \"nmap -p 53 --script dns-zone-transfer TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 25 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 25 يخدم SMTP، سأفحصه.\", \"command\": \"nmap -p 25 --script smtp-enum-users TARGET\"}"
+  },
+  {
+    "instruction": "لا أعرف شيئاً عن الهدف. ماذا أفعل؟",
+    "response": "1. nmap -F TARGET للفحص السريع\n2. nmap -sV -p- TARGET للفحص الشامل"
+  },
+  {
+    "instruction": "كيف أفحص خدمة PostgreSQL على المنفذ 5432؟",
+    "response": "{\"thought\": \"المنفذ 5432 يخدم PostgreSQL، سأفحصه.\", \"command\": \"nmap -p 5432 --script pgsql-brute TARGET\"}"
+  },
+  {
+    "instruction": "ما هو nmap؟",
+    "response": "nmap أداة لفحص المنافذ والخدمات على الشبكة."
+  },
+  {
+    "instruction": "ما هي ثغرة Zero-Day؟",
+    "response": "ثغرة غير معروفة للمطورين ولم يتم إصلاحها بعد."
+  },
+  {
+    "instruction": "ما هي ثغرة LFI؟",
+    "response": "ثغرة تسمح بقراءة ملفات محلية من السيرفر."
+  },
+  {
+    "instruction": "استنفدت كل الأدوات. هل أستسلم؟",
+    "response": "لا أستسلم. سأجرب sqlmap و dalfox و ffuf."
+  },
+  {
+    "instruction": "ما هي ثغرة Zero-Day؟",
+    "response": "ثغرة غير معروفة للمطورين ولم يتم إصلاحها بعد."
+  },
+  {
+    "instruction": "الأداة غير مثبتة. ماذا أفعل؟",
+    "response": "سأثبتها بـ apt-get install أو pip install."
+  },
+  {
+    "instruction": "الأداة غير مثبتة. ماذا أفعل؟",
+    "response": "سأثبتها بـ apt-get install أو pip install."
+  },
+  {
+    "instruction": "المنفذ 3389 (RDP) مفتوح، أعطني أمر الفحص.",
+    "response": "{\"thought\": \"المنفذ 3389 يخدم RDP، سأفحصه.\", \"command\": \"nmap -p 3389 --script rdp-enum-encryption TARGET\"}"
+  },
+  {
+    "instruction": "ما هي ثغرة LFI؟",
+    "response": "ثغرة تسمح بقراءة ملفات محلية من السيرفر."
+  },
+  {
+    "instruction": "ما هو لون السماء؟",
+    "response": "أزرق في النهار."
+  },
+  {
+    "instruction": "الأداة غير مثبتة. ماذا أفعل؟",
+    "response": "سأثبتها بـ apt-get install أو pip install."
+  },
+  {
+    "instruction": "nmap لم يجد شيئاً. ماذا أفعل؟",
+    "response": "سأجرب nmap -p- -Pn لفحص كل المنافذ وتجاوز الفلترة."
+  },
+  {
+    "instruction": "لا أعرف شيئاً عن الهدف. ماذا أفعل؟",
+    "response": "1. nmap -F TARGET للفحص السريع\n2. nmap -sV -p- TARGET للفحص الشامل"
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "أهلاً بك! أنا مساعدك الذكي. كيف أساعدك؟"
+  },
+  {
+    "instruction": "ما هي ثغرة Zero-Day؟",
+    "response": "ثغرة غير معروفة للمطورين ولم يتم إصلاحها بعد."
+  },
+  {
+    "instruction": "nikto لم يجد شيئاً. ماذا الآن؟",
+    "response": "سأجرب nuclei و gobuster للبحث عن مسارات مخفية."
+  },
+  {
+    "instruction": "ما هي ثغرة SSRF؟",
+    "response": "ثغرة تسمح للسيرفر بإرسال طلبات لعناوين داخلية."
+  },
+  {
+    "instruction": "كيف أفحص خدمة Redis على المنفذ 6379؟",
+    "response": "{\"thought\": \"المنفذ 6379 يخدم Redis، سأفحصه.\", \"command\": \"redis-cli -h TARGET ping\"}"
+  },
+  {
+    "instruction": "كيف أفحص خدمة DNS على المنفذ 53؟",
+    "response": "{\"thought\": \"المنفذ 53 يخدم DNS، سأفحصه.\", \"command\": \"nmap -p 53 --script dns-zone-transfer TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 110 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 110 يخدم POP3، سأفحصه.\", \"command\": \"nmap -p 110 -sV TARGET\"}"
+  },
+  {
+    "instruction": "استنفدت كل الأدوات. هل أستسلم؟",
+    "response": "لا أستسلم. سأجرب sqlmap و dalfox و ffuf."
+  },
+  {
+    "instruction": "ما هو nikto؟",
+    "response": "nikto أداة لفحص ثغرات الويب."
+  },
+  {
+    "instruction": "ما هو gobuster؟",
+    "response": "gobuster أداة للبحث عن المسارات المخفية في المواقع."
+  },
+  {
+    "instruction": "استنفدت كل الأدوات. هل أستسلم؟",
+    "response": "لا أستسلم. سأجرب sqlmap و dalfox و ffuf."
+  },
+  {
+    "instruction": "الأداة غير مثبتة. ماذا أفعل؟",
+    "response": "سأثبتها بـ apt-get install أو pip install."
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Alt، سأفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "ما هو nuclei؟",
+    "response": "nuclei أداة سريعة لفحص الثغرات بقوالب جاهزة."
+  },
+  {
+    "instruction": "كيف أكتشف ثغرة Zero-Day؟",
+    "response": "1. فحص سلوك التطبيق\n2. مقارنة الاستجابات المختلفة\n3. استخدام fuzzing"
+  },
+  {
+    "instruction": "استنفدت كل الأدوات. هل أستسلم؟",
+    "response": "لا أستسلم. سأجرب sqlmap و dalfox و ffuf."
+  },
+  {
+    "instruction": "أريد فحص موقع scanme.nmap.org. ضع خطة.",
+    "response": "1. nmap -p- scanme.nmap.org\n2. nikto -h http://scanme.nmap.org\n3. nuclei -u http://scanme.nmap.org"
+  },
+  {
+    "instruction": "لا أعرف شيئاً عن الهدف. ماذا أفعل؟",
+    "response": "1. nmap -F TARGET للفحص السريع\n2. nmap -sV -p- TARGET للفحص الشامل"
+  },
+  {
+    "instruction": "الأداة غير مثبتة. ماذا أفعل؟",
+    "response": "سأثبتها بـ apt-get install أو pip install."
+  },
+  {
+    "instruction": "ما هو nikto؟",
+    "response": "nikto أداة لفحص ثغرات الويب."
+  },
+  {
+    "instruction": "المنفذ 22 (SSH) مفتوح، أعطني أمر الفحص.",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH، سأفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "nikto لم يجد شيئاً. ماذا الآن؟",
+    "response": "سأجرب nuclei و gobuster للبحث عن مسارات مخفية."
+  },
+  {
+    "instruction": "ما هي ثغرة SQL Injection؟",
+    "response": "ثغرة تسمح بحقن أوامر SQL في قاعدة البيانات."
+  },
+  {
+    "instruction": "استنفدت كل الأدوات. هل أستسلم؟",
+    "response": "لا أستسلم. سأجرب sqlmap و dalfox و ffuf."
+  },
+  {
+    "instruction": "المنفذ 8080 (HTTP-Alt) مفتوح، أعطني أمر الفحص.",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Alt، سأفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "أريد فحص موقع scanme.nmap.org. ضع خطة.",
+    "response": "1. nmap -p- scanme.nmap.org\n2. nikto -h http://scanme.nmap.org\n3. nuclei -u http://scanme.nmap.org"
+  },
+  {
+    "instruction": "ما هو nuclei؟",
+    "response": "nuclei أداة سريعة لفحص الثغرات بقوالب جاهزة."
+  },
+  {
+    "instruction": "كيف أفحص شبكة محلية؟",
+    "response": "1. nmap -sn 192.168.1.0/24 لاكتشاف الأجهزة\n2. nmap -sV -p- لكل جهاز"
+  },
+  {
+    "instruction": "كيف أكتشف ثغرة Zero-Day؟",
+    "response": "1. فحص سلوك التطبيق\n2. مقارنة الاستجابات المختلفة\n3. استخدام fuzzing"
+  },
+  {
+    "instruction": "لا أعرف شيئاً عن الهدف. ماذا أفعل؟",
+    "response": "1. nmap -F TARGET للفحص السريع\n2. nmap -sV -p- TARGET للفحص الشامل"
+  },
+  {
+    "instruction": "ما هو sqlmap؟",
+    "response": "sqlmap أداة لكشف واستغلال ثغرات SQL Injection."
+  },
+  {
+    "instruction": "الأداة غير مثبتة. ماذا أفعل؟",
+    "response": "سأثبتها بـ apt-get install أو pip install."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "استنفدت كل الأدوات. هل أستسلم؟",
+    "response": "لا أستسلم. سأجرب sqlmap و dalfox و ffuf."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً وسهلاً! ما الذي تحتاجه اليوم؟"
+  },
+  {
+    "instruction": "ما هي ثغرة Zero-Day؟",
+    "response": "ثغرة غير معروفة للمطورين ولم يتم إصلاحها بعد."
+  },
+  {
+    "instruction": "المنفذ 21 (FTP) مفتوح، أعطني أمر الفحص.",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP، سأفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "nikto لم يجد شيئاً. ماذا الآن؟",
+    "response": "سأجرب nuclei و gobuster للبحث عن مسارات مخفية."
+  },
+  {
+    "instruction": "المنفذ 5432 (PostgreSQL) مفتوح، أعطني أمر الفحص.",
+    "response": "{\"thought\": \"المنفذ 5432 يخدم PostgreSQL، سأفحصه.\", \"command\": \"nmap -p 5432 --script pgsql-brute TARGET\"}"
+  },
+  {
+    "instruction": "كيف أكتشف ثغرة Zero-Day؟",
+    "response": "1. فحص سلوك التطبيق\n2. مقارنة الاستجابات المختلفة\n3. استخدام fuzzing"
+  },
+  {
+    "instruction": "لا أعرف شيئاً عن الهدف. ماذا أفعل؟",
+    "response": "1. nmap -F TARGET للفحص السريع\n2. nmap -sV -p- TARGET للفحص الشامل"
+  },
+  {
+    "instruction": "أريد فحص موقع scanme.nmap.org. ضع خطة.",
+    "response": "1. nmap -p- scanme.nmap.org\n2. nikto -h http://scanme.nmap.org\n3. nuclei -u http://scanme.nmap.org"
+  },
+  {
+    "instruction": "وجدت منفذ 27017 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 27017 يخدم MongoDB، سأفحصه.\", \"command\": \"nmap -p 27017 --script mongodb-info TARGET\"}"
+  },
+  {
+    "instruction": "المنفذ 22 يبدو مفتوحاً. ما الخطوة التالية؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH، سأفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "كيف أكتشف ثغرة Zero-Day؟",
+    "response": "1. فحص سلوك التطبيق\n2. مقارنة الاستجابات المختلفة\n3. استخدام fuzzing"
+  },
+  {
+    "instruction": "المنفذ 27017 (MongoDB) مفتوح، أعطني أمر الفحص.",
+    "response": "{\"thought\": \"المنفذ 27017 يخدم MongoDB، سأفحصه.\", \"command\": \"nmap -p 27017 --script mongodb-info TARGET\"}"
+  },
+  {
+    "instruction": "ما هي ثغرة Zero-Day؟",
+    "response": "ثغرة غير معروفة للمطورين ولم يتم إصلاحها بعد."
+  },
+  {
+    "instruction": "ما هي ثغرة XSS؟",
+    "response": "ثغرة تسمح بحقن جافاسكريبت في صفحات الويب."
+  },
+  {
+    "instruction": "الأداة غير مثبتة. ماذا أفعل؟",
+    "response": "سأثبتها بـ apt-get install أو pip install."
+  },
+  {
+    "instruction": "nmap لم يجد شيئاً. ماذا أفعل؟",
+    "response": "سأجرب nmap -p- -Pn لفحص كل المنافذ وتجاوز الفلترة."
+  },
+  {
+    "instruction": "ما هو nuclei؟",
+    "response": "nuclei أداة سريعة لفحص الثغرات بقوالب جاهزة."
+  },
+  {
+    "instruction": "ما هو gobuster؟",
+    "response": "gobuster أداة للبحث عن المسارات المخفية في المواقع."
+  },
+  {
+    "instruction": "كيف أفحص خدمة Telnet على المنفذ 23؟",
+    "response": "{\"thought\": \"المنفذ 23 يخدم Telnet، سأفحصه.\", \"command\": \"nmap -p 23 -sV TARGET\"}"
+  },
+  {
+    "instruction": "ما هو nikto؟",
+    "response": "nikto أداة لفحص ثغرات الويب."
+  },
+  {
+    "instruction": "ما هو nmap؟",
+    "response": "nmap أداة لفحص المنافذ والخدمات على الشبكة."
+  },
+  {
+    "instruction": "ما هو nikto؟",
+    "response": "nikto أداة لفحص ثغرات الويب."
+  },
+  {
+    "instruction": "ما هو gobuster؟",
+    "response": "gobuster أداة للبحث عن المسارات المخفية في المواقع."
+  },
+  {
+    "instruction": "كيف أفحص شبكة محلية؟",
+    "response": "1. nmap -sn 192.168.1.0/24 لاكتشاف الأجهزة\n2. nmap -sV -p- لكل جهاز"
+  },
+  {
+    "instruction": "لا أعرف شيئاً عن الهدف. ماذا أفعل؟",
+    "response": "1. nmap -F TARGET للفحص السريع\n2. nmap -sV -p- TARGET للفحص الشامل"
+  },
+  {
+    "instruction": "أريد فحص موقع scanme.nmap.org. ضع خطة.",
+    "response": "1. nmap -p- scanme.nmap.org\n2. nikto -h http://scanme.nmap.org\n3. nuclei -u http://scanme.nmap.org"
+  },
+  {
+    "instruction": "ما هو gobuster؟",
+    "response": "gobuster أداة للبحث عن المسارات المخفية في المواقع."
+  },
+  {
+    "instruction": "لا أعرف شيئاً عن الهدف. ماذا أفعل؟",
+    "response": "1. nmap -F TARGET للفحص السريع\n2. nmap -sV -p- TARGET للفحص الشامل"
+  },
+  {
+    "instruction": "ما هو nuclei؟",
+    "response": "nuclei أداة سريعة لفحص الثغرات بقوالب جاهزة."
+  },
+  {
+    "instruction": "ما هو sqlmap؟",
+    "response": "sqlmap أداة لكشف واستغلال ثغرات SQL Injection."
+  },
+  {
+    "instruction": "ما هي ثغرة Zero-Day؟",
+    "response": "ثغرة غير معروفة للمطورين ولم يتم إصلاحها بعد."
+  },
+  {
+    "instruction": "nikto لم يجد شيئاً. ماذا الآن؟",
+    "response": "سأجرب nuclei و gobuster للبحث عن مسارات مخفية."
+  },
+  {
+    "instruction": "ما هو nikto؟",
+    "response": "nikto أداة لفحص ثغرات الويب."
+  },
+  {
+    "instruction": "nikto لم يجد شيئاً. ماذا الآن؟",
+    "response": "سأجرب nuclei و gobuster للبحث عن مسارات مخفية."
+  },
+  {
+    "instruction": "كيف أفحص خدمة HTTPS على المنفذ 443؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS، سأفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "كيف أفحص خدمة POP3 على المنفذ 110؟",
+    "response": "{\"thought\": \"المنفذ 110 يخدم POP3، سأفحصه.\", \"command\": \"nmap -p 110 -sV TARGET\"}"
+  },
+  {
+    "instruction": "المنفذ 5432 يبدو مفتوحاً. ما الخطوة التالية؟",
+    "response": "{\"thought\": \"المنفذ 5432 يخدم PostgreSQL، سأفحصه.\", \"command\": \"nmap -p 5432 --script pgsql-brute TARGET\"}"
+  },
+  {
+    "instruction": "استنفدت كل الأدوات. هل أستسلم؟",
+    "response": "لا أستسلم. سأجرب sqlmap و dalfox و ffuf."
+  },
+  {
+    "instruction": "أريد فحص موقع scanme.nmap.org. ضع خطة.",
+    "response": "1. nmap -p- scanme.nmap.org\n2. nikto -h http://scanme.nmap.org\n3. nuclei -u http://scanme.nmap.org"
+  },
+  {
+    "instruction": "ما هي ثغرة XSS؟",
+    "response": "ثغرة تسمح بحقن جافاسكريبت في صفحات الويب."
+  },
+  {
+    "instruction": "استنفدت كل الأدوات. هل أستسلم؟",
+    "response": "لا أستسلم. سأجرب sqlmap و dalfox و ffuf."
+  },
+  {
+    "instruction": "كيف أفحص شبكة محلية؟",
+    "response": "1. nmap -sn 192.168.1.0/24 لاكتشاف الأجهزة\n2. nmap -sV -p- لكل جهاز"
+  },
+  {
+    "instruction": "كيف أفحص شبكة محلية؟",
+    "response": "1. nmap -sn 192.168.1.0/24 لاكتشاف الأجهزة\n2. nmap -sV -p- لكل جهاز"
+  },
+  {
+    "instruction": "كيف أفحص شبكة محلية؟",
+    "response": "1. nmap -sn 192.168.1.0/24 لاكتشاف الأجهزة\n2. nmap -sV -p- لكل جهاز"
+  },
+  {
+    "instruction": "ما هو gobuster؟",
+    "response": "gobuster أداة للبحث عن المسارات المخفية في المواقع."
+  },
+  {
+    "instruction": "nikto لم يجد شيئاً. ماذا الآن؟",
+    "response": "سأجرب nuclei و gobuster للبحث عن مسارات مخفية."
+  },
+  {
+    "instruction": "nmap لم يجد شيئاً. ماذا أفعل؟",
+    "response": "سأجرب nmap -p- -Pn لفحص كل المنافذ وتجاوز الفلترة."
+  },
+  {
+    "instruction": "كيف أكتشف ثغرة Zero-Day؟",
+    "response": "1. فحص سلوك التطبيق\n2. مقارنة الاستجابات المختلفة\n3. استخدام fuzzing"
+  },
+  {
+    "instruction": "كيف أكتشف ثغرة Zero-Day؟",
+    "response": "1. فحص سلوك التطبيق\n2. مقارنة الاستجابات المختلفة\n3. استخدام fuzzing"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL، سأفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "المنفذ 110 (POP3) مفتوح، أعطني أمر الفحص.",
+    "response": "{\"thought\": \"المنفذ 110 يخدم POP3، سأفحصه.\", \"command\": \"nmap -p 110 -sV TARGET\"}"
+  },
+  {
+    "instruction": "كيف أكتشف ثغرة Zero-Day؟",
+    "response": "1. فحص سلوك التطبيق\n2. مقارنة الاستجابات المختلفة\n3. استخدام fuzzing"
+  },
+  {
+    "instruction": "nikto لم يجد شيئاً. ماذا الآن؟",
+    "response": "سأجرب nuclei و gobuster للبحث عن مسارات مخفية."
+  },
+  {
+    "instruction": "ما هي ثغرة SQL Injection؟",
+    "response": "ثغرة تسمح بحقن أوامر SQL في قاعدة البيانات."
+  },
+  {
+    "instruction": "nikto لم يجد شيئاً. ماذا الآن؟",
+    "response": "سأجرب nuclei و gobuster للبحث عن مسارات مخفية."
+  },
+  {
+    "instruction": "الأداة غير مثبتة. ماذا أفعل؟",
+    "response": "سأثبتها بـ apt-get install أو pip install."
+  },
+  {
+    "instruction": "المنفذ 80 (HTTP) مفتوح، أعطني أمر الفحص.",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP، سأفحصه.\", \"command\": \"nikto -h http://TARGET && nuclei -u http://TARGET\"}"
+  },
+  {
+    "instruction": "أريد فحص موقع scanme.nmap.org. ضع خطة.",
+    "response": "1. nmap -p- scanme.nmap.org\n2. nikto -h http://scanme.nmap.org\n3. nuclei -u http://scanme.nmap.org"
+  },
+  {
+    "instruction": "المنفذ 443 يبدو مفتوحاً. ما الخطوة التالية؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS، سأفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "المنفذ 8443 (HTTPS-Alt) مفتوح، أعطني أمر الفحص.",
+    "response": "{\"thought\": \"المنفذ 8443 يخدم HTTPS-Alt، سأفحصه.\", \"command\": \"nikto -h https://TARGET:8443\"}"
+  },
+  {
+    "instruction": "كيف أكتشف ثغرة Zero-Day؟",
+    "response": "1. فحص سلوك التطبيق\n2. مقارنة الاستجابات المختلفة\n3. استخدام fuzzing"
+  },
+  {
+    "instruction": "nikto لم يجد شيئاً. ماذا الآن؟",
+    "response": "سأجرب nuclei و gobuster للبحث عن مسارات مخفية."
+  },
+  {
+    "instruction": "لا أعرف شيئاً عن الهدف. ماذا أفعل؟",
+    "response": "1. nmap -F TARGET للفحص السريع\n2. nmap -sV -p- TARGET للفحص الشامل"
+  },
+  {
+    "instruction": "كيف أكتشف ثغرة Zero-Day؟",
+    "response": "1. فحص سلوك التطبيق\n2. مقارنة الاستجابات المختلفة\n3. استخدام fuzzing"
+  },
+  {
+    "instruction": "المنفذ 445 يبدو مفتوحاً. ما الخطوة التالية؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB، سأفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "كيف أفحص شبكة محلية؟",
+    "response": "1. nmap -sn 192.168.1.0/24 لاكتشاف الأجهزة\n2. nmap -sV -p- لكل جهاز"
+  },
+  {
+    "instruction": "الأداة غير مثبتة. ماذا أفعل؟",
+    "response": "سأثبتها بـ apt-get install أو pip install."
+  },
+  {
+    "instruction": "ما هي ثغرة SQL Injection؟",
+    "response": "ثغرة تسمح بحقن أوامر SQL في قاعدة البيانات."
+  },
+  {
+    "instruction": "أريد فحص موقع scanme.nmap.org. ضع خطة.",
+    "response": "1. nmap -p- scanme.nmap.org\n2. nikto -h http://scanme.nmap.org\n3. nuclei -u http://scanme.nmap.org"
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "مرحباً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "أريد فحص موقع scanme.nmap.org. ضع خطة.",
+    "response": "1. nmap -p- scanme.nmap.org\n2. nikto -h http://scanme.nmap.org\n3. nuclei -u http://scanme.nmap.org"
+  },
+  {
+    "instruction": "ما هي ثغرة LFI؟",
+    "response": "ثغرة تسمح بقراءة ملفات محلية من السيرفر."
+  },
+  {
+    "instruction": "ما هو sqlmap؟",
+    "response": "sqlmap أداة لكشف واستغلال ثغرات SQL Injection."
+  },
+  {
+    "instruction": "nikto لم يجد شيئاً. ماذا الآن؟",
+    "response": "سأجرب nuclei و gobuster للبحث عن مسارات مخفية."
+  },
+  {
+    "instruction": "ما هو nmap؟",
+    "response": "nmap أداة لفحص المنافذ والخدمات على الشبكة."
+  },
+  {
+    "instruction": "nmap لم يجد شيئاً. ماذا أفعل؟",
+    "response": "سأجرب nmap -p- -Pn لفحص كل المنافذ وتجاوز الفلترة."
+  },
+  {
+    "instruction": "ما هو nikto؟",
+    "response": "nikto أداة لفحص ثغرات الويب."
+  },
+  {
+    "instruction": "كيف أكتشف ثغرة Zero-Day؟",
+    "response": "1. فحص سلوك التطبيق\n2. مقارنة الاستجابات المختلفة\n3. استخدام fuzzing"
+  },
+  {
+    "instruction": "nikto لم يجد شيئاً. ماذا الآن؟",
+    "response": "سأجرب nuclei و gobuster للبحث عن مسارات مخفية."
+  },
+  {
+    "instruction": "nmap لم يجد شيئاً. ماذا أفعل؟",
+    "response": "سأجرب nmap -p- -Pn لفحص كل المنافذ وتجاوز الفلترة."
+  },
+  {
+    "instruction": "المنفذ 143 (IMAP) مفتوح، أعطني أمر الفحص.",
+    "response": "{\"thought\": \"المنفذ 143 يخدم IMAP، سأفحصه.\", \"command\": \"nmap -p 143 -sV TARGET\"}"
+  },
+  {
+    "instruction": "ما هي ثغرة LFI؟",
+    "response": "ثغرة تسمح بقراءة ملفات محلية من السيرفر."
+  },
+  {
+    "instruction": "ما هي ثغرة SQL Injection؟",
+    "response": "ثغرة تسمح بحقن أوامر SQL في قاعدة البيانات."
+  },
+  {
+    "instruction": "استنفدت كل الأدوات. هل أستسلم؟",
+    "response": "لا أستسلم. سأجرب sqlmap و dalfox و ffuf."
+  },
+  {
+    "instruction": "ما هي ثغرة SSRF؟",
+    "response": "ثغرة تسمح للسيرفر بإرسال طلبات لعناوين داخلية."
+  },
+  {
+    "instruction": "كيف أكتشف ثغرة Zero-Day؟",
+    "response": "1. فحص سلوك التطبيق\n2. مقارنة الاستجابات المختلفة\n3. استخدام fuzzing"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB، سأفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "كيف أفحص خدمة HTTP-Alt على المنفذ 8080؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Alt، سأفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "ما هي ثغرة SSRF؟",
+    "response": "ثغرة تسمح للسيرفر بإرسال طلبات لعناوين داخلية."
+  },
+  {
+    "instruction": "لا أعرف شيئاً عن الهدف. ماذا أفعل؟",
+    "response": "1. nmap -F TARGET للفحص السريع\n2. nmap -sV -p- TARGET للفحص الشامل"
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً بك! أنا مساعدك الذكي. كيف أساعدك؟"
+  },
+  {
+    "instruction": "كيف أفحص خدمة SMB على المنفذ 445؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB، سأفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "nikto لم يجد شيئاً. ماذا الآن؟",
+    "response": "سأجرب nuclei و gobuster للبحث عن مسارات مخفية."
+  },
+  {
+    "instruction": "nmap لم يجد شيئاً. ماذا أفعل؟",
+    "response": "سأجرب nmap -p- -Pn لفحص كل المنافذ وتجاوز الفلترة."
+  },
+  {
+    "instruction": "ما هو sqlmap؟",
+    "response": "sqlmap أداة لكشف واستغلال ثغرات SQL Injection."
+  },
+  {
+    "instruction": "هاي",
+    "response": "وعليكم السلام! تفضل، أنا هنا لخدمتك."
+  },
+  {
+    "instruction": "استنفدت كل الأدوات. هل أستسلم؟",
+    "response": "لا أستسلم. سأجرب sqlmap و dalfox و ffuf."
+  },
+  {
+    "instruction": "ما هي ثغرة LFI؟",
+    "response": "ثغرة تسمح بقراءة ملفات محلية من السيرفر."
+  },
+  {
+    "instruction": "الأداة غير مثبتة. ماذا أفعل؟",
+    "response": "سأثبتها بـ apt-get install أو pip install."
+  },
+  {
+    "instruction": "ما هي ثغرة SQL Injection؟",
+    "response": "ثغرة تسمح بحقن أوامر SQL في قاعدة البيانات."
+  },
+  {
+    "instruction": "nmap لم يجد شيئاً. ماذا أفعل؟",
+    "response": "سأجرب nmap -p- -Pn لفحص كل المنافذ وتجاوز الفلترة."
+  },
+  {
+    "instruction": "nmap لم يجد شيئاً. ماذا أفعل؟",
+    "response": "سأجرب nmap -p- -Pn لفحص كل المنافذ وتجاوز الفلترة."
+  },
+  {
+    "instruction": "كيف أفحص خدمة HTTP على المنفذ 80؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP، سأفحصه.\", \"command\": \"nikto -h http://TARGET && nuclei -u http://TARGET\"}"
+  },
+  {
+    "instruction": "كيف أكتشف ثغرة Zero-Day؟",
+    "response": "1. فحص سلوك التطبيق\n2. مقارنة الاستجابات المختلفة\n3. استخدام fuzzing"
+  },
+  {
+    "instruction": "ما هو nikto؟",
+    "response": "nikto أداة لفحص ثغرات الويب."
+  },
+  {
+    "instruction": "لا أعرف شيئاً عن الهدف. ماذا أفعل؟",
+    "response": "1. nmap -F TARGET للفحص السريع\n2. nmap -sV -p- TARGET للفحص الشامل"
+  },
+  {
+    "instruction": "ما هي ثغرة SQL Injection؟",
+    "response": "ثغرة تسمح بحقن أوامر SQL في قاعدة البيانات."
+  },
+  {
+    "instruction": "أريد فحص موقع scanme.nmap.org. ضع خطة.",
+    "response": "1. nmap -p- scanme.nmap.org\n2. nikto -h http://scanme.nmap.org\n3. nuclei -u http://scanme.nmap.org"
+  },
+  {
+    "instruction": "nikto لم يجد شيئاً. ماذا الآن؟",
+    "response": "سأجرب nuclei و gobuster للبحث عن مسارات مخفية."
+  },
+  {
+    "instruction": "ما هو nuclei؟",
+    "response": "nuclei أداة سريعة لفحص الثغرات بقوالب جاهزة."
+  },
+  {
+    "instruction": "nmap لم يجد شيئاً. ماذا أفعل؟",
+    "response": "سأجرب nmap -p- -Pn لفحص كل المنافذ وتجاوز الفلترة."
+  },
+  {
+    "instruction": "ما هو يوم الجمعة؟",
+    "response": "آخر أيام الأسبوع."
+  },
+  {
+    "instruction": "المنفذ 25 يبدو مفتوحاً. ما الخطوة التالية؟",
+    "response": "{\"thought\": \"المنفذ 25 يخدم SMTP، سأفحصه.\", \"command\": \"nmap -p 25 --script smtp-enum-users TARGET\"}"
+  },
+  {
+    "instruction": "nmap لم يجد شيئاً. ماذا أفعل؟",
+    "response": "سأجرب nmap -p- -Pn لفحص كل المنافذ وتجاوز الفلترة."
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH، سأفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "ما هو nuclei؟",
+    "response": "nuclei أداة سريعة لفحص الثغرات بقوالب جاهزة."
+  },
+  {
+    "instruction": "الأداة غير مثبتة. ماذا أفعل؟",
+    "response": "سأثبتها بـ apt-get install أو pip install."
+  },
+  {
+    "instruction": "ما هو sqlmap؟",
+    "response": "sqlmap أداة لكشف واستغلال ثغرات SQL Injection."
+  },
+  {
+    "instruction": "كيف أفحص شبكة محلية؟",
+    "response": "1. nmap -sn 192.168.1.0/24 لاكتشاف الأجهزة\n2. nmap -sV -p- لكل جهاز"
+  },
+  {
+    "instruction": "كيف أفحص شبكة محلية؟",
+    "response": "1. nmap -sn 192.168.1.0/24 لاكتشاف الأجهزة\n2. nmap -sV -p- لكل جهاز"
+  },
+  {
+    "instruction": "كيف أكتشف ثغرة Zero-Day؟",
+    "response": "1. فحص سلوك التطبيق\n2. مقارنة الاستجابات المختلفة\n3. استخدام fuzzing"
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "مرحباً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي ثغرة XSS؟",
+    "response": "ثغرة تسمح بحقن جافاسكريبت في صفحات الويب."
+  },
+  {
+    "instruction": "ما هي ثغرة SQL Injection؟",
+    "response": "ثغرة تسمح بحقن أوامر SQL في قاعدة البيانات."
+  },
+  {
+    "instruction": "nmap لم يجد شيئاً. ماذا أفعل؟",
+    "response": "سأجرب nmap -p- -Pn لفحص كل المنافذ وتجاوز الفلترة."
+  },
+  {
+    "instruction": "ما هي ثغرة LFI؟",
+    "response": "ثغرة تسمح بقراءة ملفات محلية من السيرفر."
+  },
+  {
+    "instruction": "لا أعرف شيئاً عن الهدف. ماذا أفعل؟",
+    "response": "1. nmap -F TARGET للفحص السريع\n2. nmap -sV -p- TARGET للفحص الشامل"
+  },
+  {
+    "instruction": "ما هو nuclei؟",
+    "response": "nuclei أداة سريعة لفحص الثغرات بقوالب جاهزة."
+  },
+  {
+    "instruction": "ما هو gobuster؟",
+    "response": "gobuster أداة للبحث عن المسارات المخفية في المواقع."
+  },
+  {
+    "instruction": "أريد فحص موقع scanme.nmap.org. ضع خطة.",
+    "response": "1. nmap -p- scanme.nmap.org\n2. nikto -h http://scanme.nmap.org\n3. nuclei -u http://scanme.nmap.org"
+  },
+  {
+    "instruction": "بارك الله فيك",
+    "response": "العفو! أنا هنا دائماً لخدمتك."
+  },
+  {
+    "instruction": "كيف أفحص خدمة SMTP على المنفذ 25؟",
+    "response": "{\"thought\": \"المنفذ 25 يخدم SMTP، سأفحصه.\", \"command\": \"nmap -p 25 --script smtp-enum-users TARGET\"}"
+  },
+  {
+    "instruction": "ما هو nikto؟",
+    "response": "nikto أداة لفحص ثغرات الويب."
+  },
+  {
+    "instruction": "لا أعرف شيئاً عن الهدف. ماذا أفعل؟",
+    "response": "1. nmap -F TARGET للفحص السريع\n2. nmap -sV -p- TARGET للفحص الشامل"
+  },
+  {
+    "instruction": "المنفذ 53 يبدو مفتوحاً. ما الخطوة التالية؟",
+    "response": "{\"thought\": \"المنفذ 53 يخدم DNS، سأفحصه.\", \"command\": \"nmap -p 53 --script dns-zone-transfer TARGET\"}"
+  },
+  {
+    "instruction": "المنفذ 25 (SMTP) مفتوح، أعطني أمر الفحص.",
+    "response": "{\"thought\": \"المنفذ 25 يخدم SMTP، سأفحصه.\", \"command\": \"nmap -p 25 --script smtp-enum-users TARGET\"}"
+  },
+  {
+    "instruction": "كيف أفحص شبكة محلية؟",
+    "response": "1. nmap -sn 192.168.1.0/24 لاكتشاف الأجهزة\n2. nmap -sV -p- لكل جهاز"
+  },
+  {
+    "instruction": "nikto لم يجد شيئاً. ماذا الآن؟",
+    "response": "سأجرب nuclei و gobuster للبحث عن مسارات مخفية."
+  },
+  {
+    "instruction": "استنفدت كل الأدوات. هل أستسلم؟",
+    "response": "لا أستسلم. سأجرب sqlmap و dalfox و ffuf."
+  },
+  {
+    "instruction": "كيف أفحص شبكة محلية؟",
+    "response": "1. nmap -sn 192.168.1.0/24 لاكتشاف الأجهزة\n2. nmap -sV -p- لكل جهاز"
+  },
+  {
+    "instruction": "كيف أفحص خدمة FTP على المنفذ 21؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP، سأفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "أريد فحص موقع scanme.nmap.org. ضع خطة.",
+    "response": "1. nmap -p- scanme.nmap.org\n2. nikto -h http://scanme.nmap.org\n3. nuclei -u http://scanme.nmap.org"
+  },
+  {
+    "instruction": "ما هي ثغرة SSRF؟",
+    "response": "ثغرة تسمح للسيرفر بإرسال طلبات لعناوين داخلية."
+  },
+  {
+    "instruction": "الأداة غير مثبتة. ماذا أفعل؟",
+    "response": "سأثبتها بـ apt-get install أو pip install."
+  },
+  {
+    "instruction": "ما هو nmap؟",
+    "response": "nmap أداة لفحص المنافذ والخدمات على الشبكة."
+  },
+  {
+    "instruction": "أريد فحص موقع scanme.nmap.org. ضع خطة.",
+    "response": "1. nmap -p- scanme.nmap.org\n2. nikto -h http://scanme.nmap.org\n3. nuclei -u http://scanme.nmap.org"
+  },
+  {
+    "instruction": "المنفذ 27017 يبدو مفتوحاً. ما الخطوة التالية؟",
+    "response": "{\"thought\": \"المنفذ 27017 يخدم MongoDB، سأفحصه.\", \"command\": \"nmap -p 27017 --script mongodb-info TARGET\"}"
+  },
+  {
+    "instruction": "المنفذ 23 يبدو مفتوحاً. ما الخطوة التالية؟",
+    "response": "{\"thought\": \"المنفذ 23 يخدم Telnet، سأفحصه.\", \"command\": \"nmap -p 23 -sV TARGET\"}"
+  },
+  {
+    "instruction": "هاي",
+    "response": "مرحباً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً وسهلاً! ما الذي تحتاجه اليوم؟"
+  },
+  {
+    "instruction": "ما هو nuclei؟",
+    "response": "nuclei أداة سريعة لفحص الثغرات بقوالب جاهزة."
+  },
+  {
+    "instruction": "الأداة غير مثبتة. ماذا أفعل؟",
+    "response": "سأثبتها بـ apt-get install أو pip install."
+  },
+  {
+    "instruction": "لا أعرف شيئاً عن الهدف. ماذا أفعل؟",
+    "response": "1. nmap -F TARGET للفحص السريع\n2. nmap -sV -p- TARGET للفحص الشامل"
+  },
+  {
+    "instruction": "كيف أفحص شبكة محلية؟",
+    "response": "1. nmap -sn 192.168.1.0/24 لاكتشاف الأجهزة\n2. nmap -sV -p- لكل جهاز"
+  },
+  {
+    "instruction": "أريد فحص موقع scanme.nmap.org. ضع خطة.",
+    "response": "1. nmap -p- scanme.nmap.org\n2. nikto -h http://scanme.nmap.org\n3. nuclei -u http://scanme.nmap.org"
+  },
+  {
+    "instruction": "nmap لم يجد شيئاً. ماذا أفعل؟",
+    "response": "سأجرب nmap -p- -Pn لفحص كل المنافذ وتجاوز الفلترة."
+  },
+  {
+    "instruction": "ما هو sqlmap؟",
+    "response": "sqlmap أداة لكشف واستغلال ثغرات SQL Injection."
+  },
+  {
+    "instruction": "ما هي ثغرة Zero-Day؟",
+    "response": "ثغرة غير معروفة للمطورين ولم يتم إصلاحها بعد."
+  },
+  {
+    "instruction": "كيف أكتشف ثغرة Zero-Day؟",
+    "response": "1. فحص سلوك التطبيق\n2. مقارنة الاستجابات المختلفة\n3. استخدام fuzzing"
+  },
+  {
+    "instruction": "المنفذ 443 (HTTPS) مفتوح، أعطني أمر الفحص.",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS، سأفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "أريد فحص موقع scanme.nmap.org. ضع خطة.",
+    "response": "1. nmap -p- scanme.nmap.org\n2. nikto -h http://scanme.nmap.org\n3. nuclei -u http://scanme.nmap.org"
+  },
+  {
+    "instruction": "لا أعرف شيئاً عن الهدف. ماذا أفعل؟",
+    "response": "1. nmap -F TARGET للفحص السريع\n2. nmap -sV -p- TARGET للفحص الشامل"
+  },
+  {
+    "instruction": "ما هي ثغرة SQL Injection؟",
+    "response": "ثغرة تسمح بحقن أوامر SQL في قاعدة البيانات."
+  },
+  {
+    "instruction": "ما هو sqlmap؟",
+    "response": "sqlmap أداة لكشف واستغلال ثغرات SQL Injection."
+  },
+  {
+    "instruction": "nikto لم يجد شيئاً. ماذا الآن؟",
+    "response": "سأجرب nuclei و gobuster للبحث عن مسارات مخفية."
+  },
+  {
+    "instruction": "لا أعرف شيئاً عن الهدف. ماذا أفعل؟",
+    "response": "1. nmap -F TARGET للفحص السريع\n2. nmap -sV -p- TARGET للفحص الشامل"
+  },
+  {
+    "instruction": "أريد فحص موقع scanme.nmap.org. ضع خطة.",
+    "response": "1. nmap -p- scanme.nmap.org\n2. nikto -h http://scanme.nmap.org\n3. nuclei -u http://scanme.nmap.org"
+  },
+  {
+    "instruction": "أريد فحص موقع scanme.nmap.org. ضع خطة.",
+    "response": "1. nmap -p- scanme.nmap.org\n2. nikto -h http://scanme.nmap.org\n3. nuclei -u http://scanme.nmap.org"
+  },
+  {
+    "instruction": "ما هي ثغرة SSRF؟",
+    "response": "ثغرة تسمح للسيرفر بإرسال طلبات لعناوين داخلية."
+  },
+  {
+    "instruction": "كيف أكتشف ثغرة Zero-Day؟",
+    "response": "1. فحص سلوك التطبيق\n2. مقارنة الاستجابات المختلفة\n3. استخدام fuzzing"
+  },
+  {
+    "instruction": "nikto لم يجد شيئاً. ماذا الآن؟",
+    "response": "سأجرب nuclei و gobuster للبحث عن مسارات مخفية."
+  },
+  {
+    "instruction": "أريد فحص موقع scanme.nmap.org. ضع خطة.",
+    "response": "1. nmap -p- scanme.nmap.org\n2. nikto -h http://scanme.nmap.org\n3. nuclei -u http://scanme.nmap.org"
+  },
+  {
+    "instruction": "ما هو nmap؟",
+    "response": "nmap أداة لفحص المنافذ والخدمات على الشبكة."
+  },
+  {
+    "instruction": "استنفدت كل الأدوات. هل أستسلم؟",
+    "response": "لا أستسلم. سأجرب sqlmap و dalfox و ffuf."
+  },
+  {
+    "instruction": "nikto لم يجد شيئاً. ماذا الآن؟",
+    "response": "سأجرب nuclei و gobuster للبحث عن مسارات مخفية."
+  },
+  {
+    "instruction": "ما هو nikto؟",
+    "response": "nikto أداة لفحص ثغرات الويب."
+  },
+  {
+    "instruction": "الأداة غير مثبتة. ماذا أفعل؟",
+    "response": "سأثبتها بـ apt-get install أو pip install."
+  },
+  {
+    "instruction": "أريد فحص موقع scanme.nmap.org. ضع خطة.",
+    "response": "1. nmap -p- scanme.nmap.org\n2. nikto -h http://scanme.nmap.org\n3. nuclei -u http://scanme.nmap.org"
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "وعليكم السلام! تفضل، أنا هنا لخدمتك."
+  },
+  {
+    "instruction": "المنفذ 110 يبدو مفتوحاً. ما الخطوة التالية؟",
+    "response": "{\"thought\": \"المنفذ 110 يخدم POP3، سأفحصه.\", \"command\": \"nmap -p 110 -sV TARGET\"}"
+  },
+  {
+    "instruction": "الأداة غير مثبتة. ماذا أفعل؟",
+    "response": "سأثبتها بـ apt-get install أو pip install."
+  },
+  {
+    "instruction": "ما هو nuclei؟",
+    "response": "nuclei أداة سريعة لفحص الثغرات بقوالب جاهزة."
+  },
+  {
+    "instruction": "ما هي ثغرة SQL Injection؟",
+    "response": "ثغرة تسمح بحقن أوامر SQL في قاعدة البيانات."
+  },
+  {
+    "instruction": "الأداة غير مثبتة. ماذا أفعل؟",
+    "response": "سأثبتها بـ apt-get install أو pip install."
+  },
+  {
+    "instruction": "مرحباً",
+    "response": "أهلاً بك! أنا مساعدك الذكي. كيف أساعدك؟"
+  },
+  {
+    "instruction": "لا أعرف شيئاً عن الهدف. ماذا أفعل؟",
+    "response": "1. nmap -F TARGET للفحص السريع\n2. nmap -sV -p- TARGET للفحص الشامل"
+  },
+  {
+    "instruction": "ما هي ثغرة LFI؟",
+    "response": "ثغرة تسمح بقراءة ملفات محلية من السيرفر."
+  },
+  {
+    "instruction": "كيف أفحص شبكة محلية؟",
+    "response": "1. nmap -sn 192.168.1.0/24 لاكتشاف الأجهزة\n2. nmap -sV -p- لكل جهاز"
+  },
+  {
+    "instruction": "ما هو nikto؟",
+    "response": "nikto أداة لفحص ثغرات الويب."
+  },
+  {
+    "instruction": "كم يساوي 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "استنفدت كل الأدوات. هل أستسلم؟",
+    "response": "لا أستسلم. سأجرب sqlmap و dalfox و ffuf."
+  },
+  {
+    "instruction": "أريد فحص موقع scanme.nmap.org. ضع خطة.",
+    "response": "1. nmap -p- scanme.nmap.org\n2. nikto -h http://scanme.nmap.org\n3. nuclei -u http://scanme.nmap.org"
+  },
+  {
+    "instruction": "ما هي ثغرة XSS؟",
+    "response": "ثغرة تسمح بحقن جافاسكريبت في صفحات الويب."
+  },
+  {
+    "instruction": "nmap لم يجد شيئاً. ماذا أفعل؟",
+    "response": "سأجرب nmap -p- -Pn لفحص كل المنافذ وتجاوز الفلترة."
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS، سأفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "الأداة غير مثبتة. ماذا أفعل؟",
+    "response": "سأثبتها بـ apt-get install أو pip install."
+  },
+  {
+    "instruction": "كيف أفحص خدمة RDP على المنفذ 3389؟",
+    "response": "{\"thought\": \"المنفذ 3389 يخدم RDP، سأفحصه.\", \"command\": \"nmap -p 3389 --script rdp-enum-encryption TARGET\"}"
+  },
+  {
+    "instruction": "nikto لم يجد شيئاً. ماذا الآن؟",
+    "response": "سأجرب nuclei و gobuster للبحث عن مسارات مخفية."
+  },
+  {
+    "instruction": "كيف أفحص خدمة SSH على المنفذ 22؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH، سأفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "استنفدت كل الأدوات. هل أستسلم؟",
+    "response": "لا أستسلم. سأجرب sqlmap و dalfox و ffuf."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "أهلاً وسهلاً! ما الذي تحتاجه اليوم؟"
+  },
+  {
+    "instruction": "لا أعرف شيئاً عن الهدف. ماذا أفعل؟",
+    "response": "1. nmap -F TARGET للفحص السريع\n2. nmap -sV -p- TARGET للفحص الشامل"
+  },
+  {
+    "instruction": "لا أعرف شيئاً عن الهدف. ماذا أفعل؟",
+    "response": "1. nmap -F TARGET للفحص السريع\n2. nmap -sV -p- TARGET للفحص الشامل"
+  },
+  {
+    "instruction": "ما هي ثغرة SSRF؟",
+    "response": "ثغرة تسمح للسيرفر بإرسال طلبات لعناوين داخلية."
+  },
+  {
+    "instruction": "كيف أكتشف ثغرة Zero-Day؟",
+    "response": "1. فحص سلوك التطبيق\n2. مقارنة الاستجابات المختلفة\n3. استخدام fuzzing"
+  },
+  {
+    "instruction": "ما هو nmap؟",
+    "response": "nmap أداة لفحص المنافذ والخدمات على الشبكة."
+  },
+  {
+    "instruction": "كيف أكتشف ثغرة Zero-Day؟",
+    "response": "1. فحص سلوك التطبيق\n2. مقارنة الاستجابات المختلفة\n3. استخدام fuzzing"
+  },
+  {
+    "instruction": "لا أعرف شيئاً عن الهدف. ماذا أفعل؟",
+    "response": "1. nmap -F TARGET للفحص السريع\n2. nmap -sV -p- TARGET للفحص الشامل"
+  },
+  {
+    "instruction": "nmap لم يجد شيئاً. ماذا أفعل؟",
+    "response": "سأجرب nmap -p- -Pn لفحص كل المنافذ وتجاوز الفلترة."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "مرحباً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "المنفذ 445 (SMB) مفتوح، أعطني أمر الفحص.",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB، سأفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "كيف أفحص خدمة HTTPS-Alt على المنفذ 8443؟",
+    "response": "{\"thought\": \"المنفذ 8443 يخدم HTTPS-Alt، سأفحصه.\", \"command\": \"nikto -h https://TARGET:8443\"}"
+  },
+  {
+    "instruction": "ما هي ثغرة LFI؟",
+    "response": "ثغرة تسمح بقراءة ملفات محلية من السيرفر."
+  },
+  {
+    "instruction": "nmap لم يجد شيئاً. ماذا أفعل؟",
+    "response": "سأجرب nmap -p- -Pn لفحص كل المنافذ وتجاوز الفلترة."
+  },
+  {
+    "instruction": "وجدت منفذ 23 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 23 يخدم Telnet، سأفحصه.\", \"command\": \"nmap -p 23 -sV TARGET\"}"
+  },
+  {
+    "instruction": "أريد فحص موقع scanme.nmap.org. ضع خطة.",
+    "response": "1. nmap -p- scanme.nmap.org\n2. nikto -h http://scanme.nmap.org\n3. nuclei -u http://scanme.nmap.org"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP، سأفحصه.\", \"command\": \"nikto -h http://TARGET && nuclei -u http://TARGET\"}"
+  },
+  {
+    "instruction": "ما هي ثغرة XSS؟",
+    "response": "ثغرة تسمح بحقن جافاسكريبت في صفحات الويب."
+  },
+  {
+    "instruction": "كيف أكتشف ثغرة Zero-Day؟",
+    "response": "1. فحص سلوك التطبيق\n2. مقارنة الاستجابات المختلفة\n3. استخدام fuzzing"
+  },
+  {
+    "instruction": "المنفذ 143 يبدو مفتوحاً. ما الخطوة التالية؟",
+    "response": "{\"thought\": \"المنفذ 143 يخدم IMAP، سأفحصه.\", \"command\": \"nmap -p 143 -sV TARGET\"}"
+  },
+  {
+    "instruction": "ما هو nmap؟",
+    "response": "nmap أداة لفحص المنافذ والخدمات على الشبكة."
+  },
+  {
+    "instruction": "ما هي ثغرة XSS؟",
+    "response": "ثغرة تسمح بحقن جافاسكريبت في صفحات الويب."
+  },
+  {
+    "instruction": "nmap لم يجد شيئاً. ماذا أفعل؟",
+    "response": "سأجرب nmap -p- -Pn لفحص كل المنافذ وتجاوز الفلترة."
+  },
+  {
+    "instruction": "أريد فحص موقع scanme.nmap.org. ضع خطة.",
+    "response": "1. nmap -p- scanme.nmap.org\n2. nikto -h http://scanme.nmap.org\n3. nuclei -u http://scanme.nmap.org"
+  },
+  {
+    "instruction": "ما هو gobuster؟",
+    "response": "gobuster أداة للبحث عن المسارات المخفية في المواقع."
+  },
+  {
+    "instruction": "ما هي ثغرة SQL Injection؟",
+    "response": "ثغرة تسمح بحقن أوامر SQL في قاعدة البيانات."
+  },
+  {
+    "instruction": "ما هي ثغرة SSRF؟",
+    "response": "ثغرة تسمح للسيرفر بإرسال طلبات لعناوين داخلية."
+  },
+  {
+    "instruction": "nmap لم يجد شيئاً. ماذا أفعل؟",
+    "response": "سأجرب nmap -p- -Pn لفحص كل المنافذ وتجاوز الفلترة."
+  },
+  {
+    "instruction": "مرحباً",
+    "response": "مرحباً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "nmap لم يجد شيئاً. ماذا أفعل؟",
+    "response": "سأجرب nmap -p- -Pn لفحص كل المنافذ وتجاوز الفلترة."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "وعليكم السلام! تفضل، أنا هنا لخدمتك."
+  },
+  {
+    "instruction": "هاي",
+    "response": "أهلاً بك! أنا مساعدك الذكي. كيف أساعدك؟"
+  },
+  {
+    "instruction": "كيف أفحص شبكة محلية؟",
+    "response": "1. nmap -sn 192.168.1.0/24 لاكتشاف الأجهزة\n2. nmap -sV -p- لكل جهاز"
+  },
+  {
+    "instruction": "المنفذ 3306 (MySQL) مفتوح، أعطني أمر الفحص.",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL، سأفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "ما هي ثغرة XSS؟",
+    "response": "ثغرة تسمح بحقن جافاسكريبت في صفحات الويب."
+  },
+  {
+    "instruction": "المنفذ 6379 (Redis) مفتوح، أعطني أمر الفحص.",
+    "response": "{\"thought\": \"المنفذ 6379 يخدم Redis، سأفحصه.\", \"command\": \"redis-cli -h TARGET ping\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 143 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 143 يخدم IMAP، سأفحصه.\", \"command\": \"nmap -p 143 -sV TARGET\"}"
   }
 ]

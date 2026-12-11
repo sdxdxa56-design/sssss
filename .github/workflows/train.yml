@@ -1,4 +1,4 @@
-name: Train AI Agent - Auto Chain
+name: Train AI - Chunked 3h
 on:
   push:
     branches: [main]
@@ -11,23 +11,23 @@ permissions:
 jobs:
   train:
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 200
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.10'
       - name: Install Dependencies
-        run: pip install torch transformers datasets peft accelerate bitsandbytes requests
+        run: pip install torch transformers datasets peft accelerate requests
       - name: Restore Checkpoint
         uses: actions/cache/restore@v4
         with:
           path: |
             checkpoints
             training_state.json
-          key: checkpoint-v4-${{ github.run_number }}
-          restore-keys: checkpoint-v4-
-      - name: Train Chunk
+          key: checkpoint-v6-${{ github.run_number }}
+          restore-keys: checkpoint-v6-
+      - name: Train 3h Chunk
         env:
           PAT_TOKEN: ${{ secrets.PAT_TOKEN }}
         run: python train_resumable.py
@@ -38,7 +38,7 @@ jobs:
           path: |
             checkpoints
             training_state.json
-          key: checkpoint-v4-${{ github.run_number }}
+          key: checkpoint-v6-${{ github.run_number }}
       - name: Upload Final Model
         if: hashFiles('final_model/**') != ''
         uses: actions/upload-artifact@v4
