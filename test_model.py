@@ -11,7 +11,7 @@ def send(msg):
                      json={'chat_id': CHAT_ID, 'text': msg[:4000], 'parse_mode': 'Markdown'}, timeout=10)
     except: pass
 
-send("🧪 *بدء اختبار النموذج المدرب*\n\n⏳ جاري البحث عن النموذج...")
+send("🧪 *بدء الاختبار الشامل للنموذج المدرب*\n\n⏳ جاري البحث عن النموذج...")
 
 model_path = None
 for root, dirs, files in os.walk('.'):
@@ -44,19 +44,29 @@ def ask(prompt, max_tokens=100):
     if "<|im_end|>" in response: response = response.split("<|im_end|>")[0].strip()
     return response[:300]
 
-send("📊 *الاختبار 1: المحادثة*")
+# 1. اختبار المحادثة
+send("📊 *الاختبار 1: المحادثة العامة*")
 chat_results = ""
-for t in ["مرحباً، كيف حالك؟", "ما اسمك؟", "شكراً لك"]:
+for t in ["مرحباً، كيف حالك؟", "ما اسمك؟", "شكراً لك", "ما هي عاصمة فرنسا؟", "كيف حال الطقس اليوم؟"]:
     chat_results += f"❓ {t}\n🤖 {ask(t, 60)}\n\n"
 send(chat_results[:3500])
 
-send("📊 *الاختبار 2: الفحص*")
+# 2. اختبار الأدوات الأمنية
+send("📊 *الاختبار 2: اختيار الأدوات الأمنية*")
 scan_results = ""
-for t in ["أريد فحص منفذ 80، ماذا أفعل؟", "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟", "لم يجد nikto شيئاً. ماذا أفعل؟"]:
+for t in ["وجدت منفذ 80 مفتوحاً. ماذا أفعل؟", "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟", "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟", "لم يجد nikto شيئاً. ماذا أفعل؟", "أريد اكتشاف ثغرة SQL Injection"]:
     scan_results += f"❓ {t}\n🤖 {ask(t, 100)}\n\n"
 send(scan_results[:3500])
 
-send("🎯 *الاختبار 3: فحص حقيقي*")
+# 3. اختبار الأسئلة التعليمية (هل يعرف؟)
+send("📊 *الاختبار 3: أسئلة تعليمية*")
+edu_results = ""
+for t in ["ما هو nmap؟", "ما هي ثغرة SQL Injection؟", "كيف أستخدم Metasploit؟"]:
+    edu_results += f"❓ {t}\n🤖 {ask(t, 100)}\n\n"
+send(edu_results[:3500])
+
+# 4. اختبار فحص حقيقي
+send("🎯 *الاختبار 4: فحص حقيقي وقرار النموذج*")
 try:
     nmap = subprocess.run("nmap -F -Pn scanme.nmap.org", shell=True, capture_output=True, text=True, timeout=120).stdout
     send(f"📊 نتائج Nmap:\n```\n{nmap[:1500]}\n```")
@@ -64,4 +74,4 @@ try:
 except Exception as e:
     send(f"⚠️ فشل الفحص: {e}")
 
-send("✅ *انتهى اختبار النموذج!*")
+send("✅ *انتهى الاختبار الشامل!*")
