@@ -3,58 +3,21 @@ on:
   workflow_dispatch:
     inputs:
       target:
-        description: 'Target IP or URL'
+        description: 'Target IP'
         required: true
       chat_id:
-        description: 'Telegram Chat ID'
+        description: 'Chat ID'
         required: true
 jobs:
   scan:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.10'
-      
-      - name: Install System Tools
-        run: |
-          sudo apt-get update && sudo apt-get install -y nmap unzip
-          wget -q https://github.com/projectdiscovery/nuclei/releases/download/v3.1.10/nuclei_3.1.10_linux_amd64.zip
-          unzip -q nuclei_3.1.10_linux_amd64.zip && sudo mv nuclei /usr/local/bin/ || true
-
-      - name: Install Python Libraries
-        run: pip install torch transformers peft accelerate requests pyTelegramBotAPI
-
-      - name: Download Latest Trained Model
-        env:
-          GH_TOKEN: ${{ secrets.PAT_TOKEN }}
-        run: |
-          # تنزيل أحدث نموذج مدرب (Artifact) من العمليات السابقة
-          ARTIFACT_ID=$(gh api repos/${{ github.repository }}/actions/artifacts --jq '.artifacts[] | select(.name=="trained-agent-model") | .id' | head -n 1)
-          if [ -n "$ARTIFACT_ID" ]; then
-            echo "✅ وجدت النموذج، جاري تنزيله..."
-            gh run download --repo ${{ github.repository }} --name trained-agent-model --dir ./downloaded_model || true
-            # نقل المجلد إلى المكان الصحيح (قد يكون داخل مجلد فرعي)
-            if [ -d "./downloaded_model/final_model" ]; then
-              mv ./downloaded_model/final_model ./merged_agent
-            elif [ -d "./downloaded_model" ]; then
-              mv ./downloaded_model/* ./merged_agent 2>/dev/null || mv ./downloaded_model ./merged_agent
-            fi
-          else
-            echo "⚠️ لم يتم العثور على نموذج مدرب مسبقاً. سيتم استخدام النموذج الأساسي."
-          fi
-
-      - name: Run AI Agent
+      - name: Install Tools
+        run: sudo apt-get update && sudo apt-get install -y nmap
+      - name: Run Cloud Scan
         env:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
           TARGET: ${{ inputs.target }}
           CHAT_ID: ${{ inputs.chat_id }}
-        run: |
-          if [ -d "./merged_agent" ]; then
-            python3 autonomous_agent.py
-          else
-            echo "لا يوجد نموذج مدرب، سأقوم بفحص بسيط."
-            nmap_res=$(nmap -F -Pn $TARGET)
-            curl -s -X POST "https://api.telegram.org/bot$BOT_TOKEN/sendMessage" -d chat_id="$CHAT_ID" -d text="☁️ (بدون نموذج) نتيجة الفحص: $nmap_res"
-          fi
+        run: python3 cloud_scan.py
