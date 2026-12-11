@@ -3,9 +3,8 @@ on:
   workflow_dispatch:
     inputs:
       chat_id:
-        description: 'Telegram Chat ID'
+        description: 'Chat ID'
         required: true
-
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -28,7 +27,7 @@ jobs:
             echo "✅ Found artifact: $ARTIFACT_ID"
             gh run download --repo ${{ github.repository }} --name trained-agent-model --dir . || true
           else
-            echo "❌ No trained model found"
+            echo "❌ No model found"
           fi
       - name: Test Model
         env:
