@@ -1,0 +1,37 @@
+name: Test Trained Model
+on:
+  workflow_dispatch:
+    inputs:
+      chat_id:
+        description: 'Telegram Chat ID'
+        required: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - name: Install Dependencies
+        run: |
+          sudo apt-get update && sudo apt-get install -y nmap
+          pip install torch transformers peft accelerate requests
+      - name: Download Trained Model
+        env:
+          GH_TOKEN: ${{ secrets.PAT_TOKEN }}
+        run: |
+          ARTIFACT_ID=$(gh api repos/${{ github.repository }}/actions/artifacts --jq '.artifacts[] | select(.name=="trained-agent-model") | .id' | head -n 1)
+          if [ -n "$ARTIFACT_ID" ]; then
+            echo "✅ Found artifact: $ARTIFACT_ID"
+            gh run download --repo ${{ github.repository }} --name trained-agent-model --dir . || true
+          else
+            echo "❌ No trained model found"
+          fi
+      - name: Test Model
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          CHAT_ID: ${{ inputs.chat_id }}
+        run: python3 test_model.py
