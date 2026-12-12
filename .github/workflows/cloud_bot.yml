@@ -1,0 +1,39 @@
+name: Cloud Agent Council (24/7)
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '0 */5 * * *' # يعمل كل 5 ساعات تلقائياً
+  workflow_dispatch:
+
+jobs:
+  run_bot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350 # 5 ساعات و 50 دقيقة (أقصى حد لـ GitHub)
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      
+      - name: Install System & Python Libraries
+        run: |
+          sudo apt-get update && sudo apt-get install -y nmap
+          pip install torch transformers peft accelerate requests pyTelegramBotAPI duckduckgo-search
+
+      - name: Download Trained Model
+        env:
+          GH_TOKEN: ${{ secrets.PAT_TOKEN }}
+        run: |
+          ARTIFACT_ID=$(gh api repos/${{ github.repository }}/actions/artifacts --jq '.artifacts[] | select(.name=="trained-agent-model") | .id' | head -n 1)
+          if [ -n "$ARTIFACT_ID" ]; then
+            gh run download --repo ${{ github.repository }} --name trained-agent-model --dir ./merged_agent
+          else
+            echo "❌ لم يتم العثور على النموذج المدرب"
+            exit 1
+          fi
+
+      - name: Run Cloud Bot
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+        run: python3 council_bot.py
