@@ -1,0 +1,1 @@
+[{"instruction": "افحص 10.0.4.1", "response": "{\"thought\": \"سأستخدم nmap\", \"command\": \"nmap -F 10.0.4.1\"}"}]
