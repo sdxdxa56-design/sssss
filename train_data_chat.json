@@ -1,1 +1,8002 @@
-[{"instruction": "مرحبا", "response": "أهلاً"}]
+[
+  {
+    "instruction": "أهلاً بك",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "هاي",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "هاي",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "هاي",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "هاي",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "هاي",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "هاي",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "هاي",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "هاي",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "هاي",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "هاي",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "هاي",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "هاي",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "هاي",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "هاي",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "هاي",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "هاي",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "هاي",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "هاي",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "هاي",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "هاي",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "هاي",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "هاي",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "هاي",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "هاي",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "هاي",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "هاي",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "هاي",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "هاي",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "هاي",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "هاي",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "هاي",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "هاي",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "هاي",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "هاي",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "هاي",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "هاي",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "هاي",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "هاي",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "هاي",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "هاي",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "هاي",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "هاي",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "هاي",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "هاي",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "هاي",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "هاي",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "هاي",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "هاي",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "هاي",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "هاي",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "هاي",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "هاي",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "هاي",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "هاي",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "هاي",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "هاي",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "هاي",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "هاي",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "هاي",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "هاي",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "هاي",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "هاي",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "هاي",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "هاي",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "هاي",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "هاي",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "هاي",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "هاي",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "هاي",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "هاي",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "هاي",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "هاي",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "هاي",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "هاي",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "هاي",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "هاي",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "هاي",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "هاي",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "هاي",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "هاي",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "هاي",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "هاي",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "صباح الخير",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "كيف حالك؟",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "مرحباً بك!"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً بك",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "هاي",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "السلام عليكم",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "مساء الخير",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "4."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "مرحباً! أنا مساعدك الذكي."
+  },
+  {
+    "instruction": "ما هو 2+2؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "4."
+  },
+  {
+    "instruction": "مرحبا",
+    "response": "أهلاً بك! كيف يمكنني مساعدتك؟"
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "باريس."
+  },
+  {
+    "instruction": "من أنت؟",
+    "response": "أنا مساعدك الذكي المدرب محلياً."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "وعليكم السلام! أنا بخير، وأنت؟"
+  },
+  {
+    "instruction": "ما هي عاصمة فرنسا؟",
+    "response": "4."
+  },
+  {
+    "instruction": "ما اسمك؟",
+    "response": "القاهرة."
+  },
+  {
+    "instruction": "أهلاً",
+    "response": "أهلاً! أرسل لي أمرك وسأنفذه."
+  },
+  {
+    "instruction": "ما هي عاصمة مصر؟",
+    "response": "القاهرة."
+  }
+]

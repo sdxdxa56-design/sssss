@@ -1,1 +1,1402 @@
-[{"instruction": "افحص 10.0.4.1", "response": "{\"thought\": \"سأستخدم nmap\", \"command\": \"nmap -F 10.0.4.1\"}"}]
+[
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 3306 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 3306 يخدم MySQL. سأقوم بفحصه.\", \"command\": \"nmap -p 3306 --script mysql-info TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 80 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 80 يخدم HTTP. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 443 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 443 يخدم HTTPS. سأقوم بفحصه.\", \"command\": \"nikto -h https://TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 21 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 21 يخدم FTP. سأقوم بفحصه.\", \"command\": \"nmap -p 21 --script ftp-anon TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 22 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 22 يخدم SSH. سأقوم بفحصه.\", \"command\": \"nmap -p 22 --script ssh-auth-methods TARGET\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 8080 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 8080 يخدم HTTP-Proxy. سأقوم بفحصه.\", \"command\": \"nikto -h http://TARGET:8080\"}"
+  },
+  {
+    "instruction": "وجدت منفذ 445 مفتوحاً. ماذا أفعل؟",
+    "response": "{\"thought\": \"المنفذ 445 يخدم SMB. سأقوم بفحصه.\", \"command\": \"nmap -p 445 --script smb-vuln-ms17-010 TARGET\"}"
+  }
+]
